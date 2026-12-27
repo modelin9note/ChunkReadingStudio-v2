@@ -1,0 +1,260 @@
+## life8 | 여행과 뜻밖의 일 | Trips and Surprises | B1+ | 동생 유리가 찾아옵니다. 여행 계획, 기차표, 호텔, 관광 안내, 날씨와 취소까지 여행에서 만나는 거의 모든 상황입니다.
+
+@@ L71 | B1+ | Planning with Yuri | 유리와 세우는 계획 | 76일째 · 영상 통화 | would rather, 의견 맞추기
+C: Yuri=g
+X: 유리가 휴가를 내고 오기로 했습니다. 함께 보낼 수 있는 날은 단 나흘입니다.
+Yuri> I land on Friday morning. | I've made | a list! // 나는 금요일 아침에 도착해 | 내가 만들었어 | 목록을 // 나 금요일 아침에 도착해. 목록도 만들었어!
+Sora> How long is it? // 그게 얼마나 길어 // 얼마나 긴데?
+Yuri> Only thirty-one places. // 겨우 서른한 곳이야 // 겨우 서른한 군데야.
+Sora> Yuri, | we have four days. // 유리야 | 우리는 나흘이 있어 // 유리야, 우리 나흘밖에 없어.
+Yuri> We can sleep | on the plane home. // 우리는 잘 수 있어 | 집에 가는 비행기에서 // 잠은 집에 가는 비행기에서 자면 되지.
+Sora> I'd rather see | three places well | than thirty places badly. // 나는 차라리 보고 싶어 | 세 곳을 제대로 | 서른 곳을 대충 보느니 // 서른 군데를 대충 보느니 세 군데를 제대로 보고 싶어.
+Yuri> You've changed. | You used to run | through museums. // 언니 변했다 | 언니는 뛰곤 했잖아 | 박물관들을 // 언니 변했다. 예전엔 박물관도 뛰어다니면서 봤잖아.
+Sora> How about this? | You choose one, | I choose one, | and we leave one day empty. // 이건 어때 | 네가 하나 고르고 | 내가 하나 고르고 | 그리고 하루는 비워 두자 // 이러면 어때? 네가 하나, 내가 하나 고르고, 하루는 비워 두는 거야.
+Yuri> Empty? | What do people do | on an empty day? // 비워 둔다고 | 사람들은 무엇을 해 | 빈 날에 // 비워 둔다고? 빈 날에는 뭘 하는데?
+Sora> Drink coffee. | Get lost. | Meet a dog. // 커피를 마셔 | 길을 잃어 | 개를 만나 // 커피 마시고, 길도 잃고, 개도 만나고.
+Yuri> Fine. | I choose | the lighthouse at Gull Point. // 좋아 | 나는 고를래 | 걸 포인트의 등대를 // 알았어. 난 걸 포인트 등대로 할래.
+Sora> Perfect. | I'll book the train, | and you pack light. // 완벽해 | 나는 기차를 예약할게 | 그리고 너는 짐을 가볍게 싸 // 좋아. 기차는 내가 예약할 테니 넌 짐이나 가볍게 싸.
+Yuri> Define "light." // "가볍게"를 정의해 봐 // "가볍게"가 어느 정도야?
+Sora> One bag. | And tie | a yellow ribbon | on it. // 가방 하나 | 그리고 묶어 | 노란 리본을 | 거기에 // 가방 하나. 그리고 노란 리본을 묶어 둬.
+V: land=도착하다, 착륙하다; list=목록; would rather=차라리 ~하고 싶다; badly=엉망으로; run through=급히 훑다; empty=비어 있는; get lost=길을 잃다; lighthouse=등대; pack light=짐을 가볍게 싸다; define=정의하다; tie=묶다; ribbon=리본
+Q: How do they decide what to do? | *Each chooses one place, and one day stays empty. | They visit all thirty-one places. | Sora chooses everything. | You choose one, I choose one, and we leave one day empty.라고 정했습니다.
+Q: Why does Sora tell Yuri to tie a yellow ribbon? | *It makes the bag easy to find or describe. | It is a rule on the train. | Yuri loves yellow. | L02에서 노란 리본 덕분에 가방을 설명할 수 있었습니다.
+Q: You prefer walking to taking a taxi. What do you say? | *I'd rather walk than take a taxi. | I'd rather to walk than taxi. | I rather walking to a taxi. | would rather 뒤에는 to 없이 동사원형이 옵니다.
+R: thirty-one places / four days / three places well / an empty day / one bag, yellow ribbon
+G: would rather A than B :: 둘 중 더 원하는 쪽을 말합니다. **I'd rather stay home than go out.** / **I'd rather not.**(안 하는 게 좋겠어) 뒤에는 항상 동사원형입니다. 소리는 [아이드 래더]로 이어집니다.
+G: 의견을 맞추는 말 :: **How about this?** / **Let's meet in the middle.** / **You choose one, I choose one.** / **I'm open to anything.** 원하는 것이 다를 때 거절보다 새 제안을 내는 표현들입니다.
+
+@@ L72 | B1+ | Two Tickets to Gull Point | 걸 포인트행 두 장 | 78일째 · 기차역 | 표 종류 고르기, 간접의문문
+C: Clerk=f; Yuri=g
+X: 노란 리본을 단 유리의 가방이 무사히 도착했습니다. 두 사람은 다음 날 아침 기차역으로 갑니다.
+Sora> Good morning. | Two tickets to Gull Point, | please. // 안녕하세요 | 걸 포인트행 표 두 장이요 | 부탁해요 // 안녕하세요. 걸 포인트행 두 장 주세요.
+Clerk> One way | or round trip? // 편도요 | 아니면 왕복이요 // 편도요, 왕복이요?
+Sora> Round trip. | We're coming back | tomorrow evening. // 왕복이요 | 저희는 돌아와요 | 내일 저녁에 // 왕복이요. 내일 저녁에 돌아와요.
+Clerk> The next train | leaves at nine forty. | There's also a slower one | at ten. // 다음 기차는 | 9시 40분에 떠나요 | 더 느린 것도 있어요 | 열 시에 // 다음 기차는 9시 40분이에요. 열 시에 느린 기차도 있고요.
+Yuri> Why would anyone | take the slow one? // 왜 누가 | 느린 것을 타겠어요 // 누가 느린 걸 타요?
+Clerk> It's half the price, | and it follows the coast. // 가격이 절반이에요 | 그리고 해안을 따라가요 // 값이 절반인 데다 해안을 따라가거든요.
+Sora> Could you tell me | how long it takes? // 말해 주시겠어요 | 얼마나 걸리는지 // 얼마나 걸리는지 알려 주시겠어요?
+Clerk> Two and a half hours. | The fast one | takes ninety minutes. // 두 시간 반이요 | 빠른 것은 | 90분 걸려요 // 두 시간 반이요. 빠른 건 90분이고요.
+Yuri> One extra hour | on a four-day trip? // 한 시간을 더 | 나흘짜리 여행에서 // 나흘 여행에 한 시간을 더 쓴다고?
+Sora> With the sea | outside the window. // 바다와 함께 | 창밖의 // 창밖에 바다를 두고 말이야.
+Yuri> Okay, okay. | The slow one. // 알았어, 알았어 | 느린 것으로 // 알았어, 느린 걸로 해.
+Clerk> Would you like | seats on the right side? | That's where the view is. // 원하세요 | 오른쪽 좌석을 | 거기가 전망이 있는 쪽이에요 // 오른쪽 좌석으로 드릴까요? 그쪽이 경치가 좋아요.
+Sora> Yes, please. | Do we need | to change trains? // 네, 부탁해요 | 필요가 있나요 | 기차를 갈아탈 // 네. 갈아타야 하나요?
+Clerk> No, | it's direct. | Platform four. | Don't get on | at platform five. // 아니요 | 직행이에요 | 4번 승강장이요 | 타지 마세요 | 5번 승강장에서 // 아니요, 직행이에요. 4번 승강장이요. 5번에서 타시면 안 돼요.
+Sora> I know. | I've been | to Pine Hill. // 알아요 | 저는 가 봤어요 | 파인 힐에 // 알아요. 저, 파인 힐에 가 본 적 있거든요.
+V: one way=편도; round trip=왕복; coast=해안; half the price=절반 가격; extra=추가의; view=전망; change trains=갈아타다; direct=직행의; platform=승강장; have been to=~에 가 본 적이 있다
+Q: Why do they choose the slow train? | *It is cheaper and follows the coast. | The fast train is full. | It leaves earlier. | 값이 절반이고 바다가 보이기 때문입니다.
+Q: Why does Sora mention Pine Hill? | *She once took the wrong train and ended up there. | She was born there. | The lighthouse is there. | L22에서 벤과 기차를 잘못 타 파인 힐에 갔습니다.
+Q: Which question is the most polite? | *Could you tell me how long it takes? | How long it takes? | Tell me how long. | Could you tell me 뒤에는 주어 + 동사 순서입니다.
+R: round trip / nine forty or ten / follows the coast / right side / platform four
+G: Could you tell me …? :: 질문을 한 겹 감싸 공손하게 만듭니다. 뒤는 평서문 순서입니다. **How long does it take?** → **Could you tell me how long it takes?** / **Where is it?** → **Could you tell me where it is?**
+G: 표 살 때 단어 :: **one way**(편도) / **round trip**(왕복; 영국은 return) / **direct**(직행) / **transfer**(갈아타기) / **window or aisle**(창가·통로) / **refundable**(환불 가능). 마지막 질문으로 **Which platform?**을 잊지 마세요.
+
+@@ L73 | B1+ | Checking In | 체크인 | 78일째 · 호텔 | 예약 확인, 조건 묻기
+C: Receptionist=m; Yuri=g
+X: 등대가 보이는 작은 호텔. 예약은 분명히 했는데 직원의 표정이 어둡습니다.
+Receptionist> Welcome to the Gull Inn. | Do you have a reservation? // 걸 인에 오신 것을 환영해요 | 예약하셨나요 // 걸 인에 오신 걸 환영합니다. 예약하셨어요?
+Sora> Yes, | under Sora Kim. | One night, | two beds. // 네 | 김소라라는 이름으로요 | 하룻밤 | 침대 두 개 // 네, 김소라로 했어요. 하룻밤, 침대 두 개요.
+Receptionist> Let me see. | Kim… Kim… | I'm not finding it. // 볼게요 | 김… 김… | 찾을 수가 없네요 // 볼게요. 김… 김… 안 보이는데요.
+Sora> I have a confirmation email. | Here's the number. // 확인 이메일이 있어요 | 여기 번호예요 // 확인 메일이 있어요. 여기 번호요.
+Receptionist> Ah, here it is. | It's under | "Laura Kim." // 아, 여기 있네요 | 이름이 되어 있어요 | "로라 김"으로 // 아, 여기 있네요. "로라 김"으로 되어 있어요.
+Sora> Of course it is. // 당연히 그렇겠죠 // 그럴 줄 알았어요.
+Receptionist> Could I see | your passport | and a credit card? // 볼 수 있을까요 | 여권을 | 그리고 신용카드를 // 여권이랑 신용카드 좀 보여 주시겠어요?
+Yuri> Is breakfast included? // 아침 식사가 포함되나요 // 조식 포함인가요?
+Receptionist> Yes, | from seven to ten, | in the blue room. // 네 | 일곱 시부터 열 시까지 | 파란 방에서 // 네, 일곱 시부터 열 시까지 파란 방에서 드립니다.
+Sora> And what time | is checkout? // 그리고 몇 시가 | 체크아웃인가요 // 체크아웃은 몇 시예요?
+Receptionist> Eleven. | But you can leave | your bags with us | after that. // 열한 시요 | 하지만 맡기실 수 있어요 | 가방을 저희에게 | 그 뒤에 // 열한 시요. 그 뒤에도 짐은 맡겨 두실 수 있어요.
+Yuri> Can we see the lighthouse | from our room? // 등대를 볼 수 있나요 | 저희 방에서 // 방에서 등대가 보이나요?
+Receptionist> You can see | nothing else. | It shines in your window | every ten seconds. // 보실 수 있어요 | 다른 건 아무것도 안 보이고요 | 그것은 창으로 비쳐요 | 10초마다 // 그것만 보이죠. 10초마다 창문으로 불빛이 들어와요.
+Sora> All night? // 밤새도록요 // 밤새도록요?
+Receptionist> The curtains | are very thick. | Enjoy your stay, | Laura. // 커튼이 | 아주 두꺼워요 | 즐겁게 지내세요 | 로라 // 커튼이 아주 두껍답니다. 편히 쉬세요, 로라 님.
+V: reservation=예약; under=~의 이름으로; confirmation=확인(서); included=포함된; checkout=체크아웃; leave=맡기다; lighthouse=등대; shine=비치다; curtain=커튼; enjoy your stay=편히 쉬세요
+Q: Why couldn't the receptionist find the booking? | *It was under the wrong name. | Sora booked the wrong day. | The hotel was full. | Sora가 Laura로 적혀 있었습니다. 루이스의 실수가 여기서도 되풀이됩니다.
+Q: What can they do after checkout? | *Leave their bags at the hotel | Stay in the room until evening | Eat breakfast again | you can leave your bags with us after that이라고 했습니다.
+Q: You booked with your sister's name. What do you say at the desk? | *It's under my sister's name. | It's below my sister. | It's behind my sister's name. | 예약 이름은 under로 말합니다.
+R: under Sora Kim / confirmation email / breakfast, seven to ten / checkout at eleven / every ten seconds
+G: 체크인 때 묻는 다섯 가지 :: **Is breakfast included?** / **What time is checkout?** / **Can I leave my bags after checkout?** / **What's the Wi-Fi password?** / **Is there a deposit?**(보증금이 있나요?) 번호로 적어 가면 빠뜨리지 않습니다.
+G: 예약을 못 찾을 때 :: **I have a confirmation email.** / **Could you check under Kim?** / **It might be under my first name.** 이름의 철자를 불러 주세요. 화내기보다 증거를 먼저 보여 주는 편이 빠릅니다.
+
+@@ L74 | B1+ | A Problem with the Room | 방에 문제가 있어요 | 78일째 · 호텔 전화 | 문제 말하고 해결 요청하기
+C: Receptionist=m; Yuri=g
+X: 등대 불빛보다 더한 문제가 있었습니다. 창문이 닫히지 않고, 갈매기 한 마리가 들어와 있습니다.
+Sora> Hello, front desk? | This is room twelve. // 여보세요, 프런트죠 | 여기는 12호실이에요 // 여보세요, 프런트죠? 12호실인데요.
+Receptionist> Good evening. | How can I help? // 안녕하세요 | 어떻게 도와드릴까요 // 안녕하세요. 무엇을 도와드릴까요?
+Sora> There are a few problems | with our room. // 몇 가지 문제가 있어요 | 저희 방에 // 방에 문제가 몇 가지 있어요.
+Sora> First, | the window won't close. // 첫째 | 창문이 닫히지 않아요 // 우선 창문이 안 닫혀요.
+Receptionist> I'm sorry to hear that. | And second? // 죄송합니다 | 그리고 둘째는요 // 죄송합니다. 두 번째는요?
+Yuri> Tell him | about the bird! // 그에게 말해 | 새에 대해 // 새 얘기 해!
+Sora> There's a seagull | on my bed. // 갈매기가 있어요 | 제 침대 위에 // 제 침대에 갈매기가 있어요.
+Receptionist> Is it a white one | with a gray wing? // 하얀 건가요 | 회색 날개가 있는 // 하얗고 날개가 회색인가요?
+Sora> Yes. | How did you know? // 네 | 어떻게 아셨어요 // 네. 어떻게 아셨어요?
+Receptionist> That's Gerald. | He likes | that room. // 그건 제럴드예요 | 그는 좋아해요 | 그 방을 // 제럴드네요. 그 방을 좋아하거든요.
+Sora> Could you send | someone up, please? | Or could we | change rooms? // 보내 주시겠어요 | 누군가를 위로 | 아니면 할 수 있을까요 | 방을 바꾸는 것을 // 누구 좀 올려 보내 주시겠어요? 아니면 방을 바꿔 주시거나요.
+Receptionist> I can move you | to room twenty. | It's bigger, | at no extra charge. // 옮겨 드릴 수 있어요 | 20호실로 | 더 커요 | 추가 요금 없이 // 20호실로 옮겨 드릴게요. 더 넓은 방이고 추가 요금은 없습니다.
+Sora> That would be great. | Does the window close? // 그러면 정말 좋겠어요 | 창문은 닫히나요 // 그러면 정말 좋죠. 창문은 닫히나요?
+Receptionist> It does. | Gerald hates | that room. // 닫혀요 | 제럴드는 아주 싫어해요 | 그 방을 // 닫힙니다. 제럴드가 아주 싫어하는 방이에요.
+Yuri> I want | a photo with him first! // 나는 원해 | 먼저 그와 사진을 // 먼저 사진부터 찍을래!
+V: front desk=프런트; won't=~하려 하지 않다, 안 ~되다; seagull=갈매기; wing=날개; send up=올려 보내다; change rooms=방을 바꾸다; at no extra charge=추가 요금 없이; hate=몹시 싫어하다
+Q: What are the two problems in room twelve? | *The window won't close, and there is a bird. | The room is small, and it is dark. | The bed is broken, and it is cold. | 창문이 닫히지 않고 갈매기가 침대에 있습니다.
+Q: How does the hotel solve it? | *They move the sisters to a bigger room for free. | They catch Gerald and close the window. | They give the money back. | 추가 요금 없이 더 큰 20호실로 옮겨 줍니다.
+Q: Your heater is broken. What do you tell the front desk? | *The heater won't turn on. Could you send someone up? | The heater doesn't want me. Come here. | I won't turn on. Please heat. | 문제 한 문장 + 원하는 해결 한 문장이면 충분합니다.
+R: room twelve / window won't close / seagull on my bed / send someone up / room twenty
+G: 사물 + won't :: 물건이 말을 안 들을 때 won't를 씁니다. **The window won't close.** / **The door won't open.** / **My phone won't charge.** 미래가 아니라 "아무리 해도 안 된다"는 뜻입니다.
+G: 문제 + 원하는 해결 :: 불평만 하면 상대가 무엇을 해 줘야 할지 모릅니다. **There's a problem with our room. Could we change rooms?** / **Could you send someone up?** 좋은 해결을 들었을 때는 **That would be great.**
+
+@@ L75 | B1+ | What Should We See? | 뭘 봐야 할까요? | 79일째 · 관광 안내소 | 추천 묻기, worth -ing
+C: Guide=f; Yuri=g
+X: 걸 포인트의 아침. 유리는 지도에 이미 별표를 열네 개나 그려 놓았습니다.
+Yuri> Hi! | We only have today. | What should we | not miss? // 안녕하세요 | 저희는 오늘뿐이에요 | 무엇을 해야 할까요 | 놓치지 말아야 // 안녕하세요! 저희 오늘 하루뿐인데, 꼭 봐야 할 게 뭐예요?
+Guide> The lighthouse, of course. | But don't go now. // 물론 등대죠 | 하지만 지금 가지 마세요 // 물론 등대죠. 그런데 지금은 가지 마세요.
+Sora> Why not? // 왜요 // 왜요?
+Guide> The line is an hour long | in the morning. | Go after three. // 줄이 한 시간이에요 | 아침에는 | 세 시 이후에 가세요 // 오전엔 한 시간씩 줄을 서요. 세 시 넘어서 가세요.
+Yuri> Is the fish market | worth visiting? // 수산 시장은 | 가 볼 만한가요 // 수산 시장은 가 볼 만해요?
+Guide> If you like fish at dawn, yes. | It's already closed. // 새벽 생선을 좋아하시면요, 네 | 벌써 닫았어요 // 새벽 생선을 좋아하시면요. 벌써 문 닫았어요.
+Guide> What I'd do | is walk | the old smugglers' path. // 제가 할 일은 | 걷는 거예요 | 옛 밀수꾼의 길을 // 저라면 옛 밀수꾼 길을 걷겠어요.
+Yuri> Smugglers? | Now you're talking! // 밀수꾼이요 | 이제 말이 통하네요 // 밀수꾼이요? 이제야 얘기가 되네요!
+Guide> It starts behind the church | and ends at a tiny beach. // 교회 뒤에서 시작해요 | 그리고 아주 작은 해변에서 끝나요 // 교회 뒤에서 시작해서 아주 작은 해변에서 끝나요.
+Sora> Is it hard to walk? // 걷기 힘든가요 // 걷기 힘든가요?
+Guide> Not at all, | as long as | you're wearing good shoes. // 전혀요 | ~하기만 하면 | 좋은 신발을 신고 있다 // 전혀요, 좋은 신발만 신으셨으면요.
+Yuri> Where do local people | eat lunch? // 현지 사람들은 어디서 | 점심을 먹나요 // 여기 분들은 점심을 어디서 드세요?
+Guide> At my brother's place. | I'm not saying that | because he's my brother. // 제 남동생 가게에서요 | 그렇게 말하는 게 아니에요 | 그가 제 동생이라서 // 제 남동생 가게요. 동생이라서 하는 말은 아니에요.
+Sora> And if he weren't | your brother? // 그리고 만약 그가 아니라면요 | 당신의 동생이 // 동생이 아니었다면요?
+Guide> Then I'd say | the soup is | a little salty. // 그럼 말하겠죠 | 수프가 ~라고 | 조금 짜다 // 그럼 수프가 조금 짜다고 말했겠죠.
+V: miss=놓치다; of course=물론; line=줄; worth -ing=~할 가치가 있는; dawn=새벽; smuggler=밀수꾼; path=길; tiny=아주 작은; as long as=~하기만 하면; local=현지의; salty=짠
+Q: When should they visit the lighthouse? | *After three in the afternoon | Early in the morning | At dawn | 아침에는 줄이 한 시간이므로 세 시 이후를 권했습니다.
+Q: What does the guide really think of her brother's soup? | *It is a little salty. | It is the best in town. | It is too expensive. | 동생이 아니라면 "조금 짜다"고 했을 거라고 솔직히 털어놓습니다.
+Q: You want honest advice about a place. What do you ask? | *Is it worth visiting? | Is it worthy to me visit? | Does it have worth of go? | be worth 뒤에는 -ing가 옵니다.
+R: only today / after three / smugglers' path / good shoes / brother's place
+G: worth + -ing :: **Is it worth visiting?** / **It's worth seeing.** / **It's not worth waiting an hour.** 명사도 됩니다. **It's worth the money.** 추천을 받을 때 가장 솔직한 답을 끌어내는 질문입니다.
+G: 현지인에게 묻기 :: **Where do local people eat?** / **What would you do with one day here?** / **Is there anything we should avoid?** 유명한 곳보다 상대의 실제 습관을 물으면 더 좋은 답을 듣습니다. **What I'd do is …**는 "저라면"입니다.
+
+@@ L76 | B1+ | Could You Take Our Picture? | 사진 좀 찍어 주실래요? | 79일째 · 등대 | 사진 부탁과 요구
+C: Man=m; Yuri=g
+X: 세 시 반, 등대 앞. 자매는 팔이 짧아 등대와 얼굴을 한 화면에 담지 못합니다.
+Sora> Excuse me. | Would you mind | taking our picture? // 실례합니다 | 꺼리시나요 | 저희 사진을 찍는 것을 // 실례합니다. 저희 사진 좀 찍어 주실 수 있을까요?
+Man> Not at all. | Do I just | press this? // 전혀요 | 제가 그냥 | 이것을 누르나요 // 그럼요. 이것만 누르면 되나요?
+Yuri> Yes. | Could you get | the whole lighthouse in? // 네 | 넣어 주시겠어요 | 등대 전체를 // 네. 등대가 다 나오게 해 주시겠어요?
+Man> I'll have to | step back a little. // 저는 해야겠네요 | 조금 뒤로 물러서는 것을 // 조금 뒤로 가야겠네요.
+Sora> Careful! | There's a step | behind you. // 조심하세요 | 계단이 있어요 | 당신 뒤에 // 조심하세요! 뒤에 턱이 있어요.
+Man> Thanks. | Ready? | Say cheese! // 고마워요 | 준비됐어요 | 치즈 하세요 // 고마워요. 준비됐죠? 자, 치즈!
+Yuri> In Korea, | we say kimchi! // 한국에서는 | 우리는 김치라고 해요 // 한국에선 "김치"라고 해요!
+Man> Kimchi, then! | One, two, three. | Let me take one more. // 그럼 김치 | 하나, 둘, 셋 | 한 장 더 찍을게요 // 그럼 김치! 하나, 둘, 셋. 한 장 더 찍을게요.
+Man> How's that? // 그거 어때요 // 어때요?
+Yuri> They're great! | Um, | but where is | the lighthouse? // 정말 좋아요 | 음 | 그런데 어디 있어요 | 등대는 // 잘 나왔네요! 음, 그런데 등대는 어디 갔죠?
+Man> Oh. | I was looking | at your smiles. // 아 | 저는 보고 있었어요 | 두 분의 미소를 // 아, 두 분 웃는 얼굴만 보고 있었네요.
+Sora> Would you like us | to take one of you, too? // 원하세요 | 저희가 당신 사진도 찍는 것을 // 저희도 한 장 찍어 드릴까요?
+Man> That's kind. | My wife used to | do that. // 친절하시네요 | 제 아내가 하곤 했어요 | 그것을 // 고마워요. 예전엔 아내가 찍어 줬는데.
+Man> She always cut off | the lighthouse, too. // 그녀도 항상 잘랐어요 | 등대를 // 아내도 늘 등대를 잘라 먹었죠.
+Sora> Then this one | will have both. | Kimchi! // 그럼 이번 것은 | 둘 다 담을게요 | 김치 // 그럼 이번엔 둘 다 담아 드릴게요. 김치!
+V: would you mind=~해 주시겠어요?; press=누르다; whole=전체의; get in=안에 넣다; step back=뒤로 물러서다; step=계단, 턱; smile=미소; used to=~하곤 했다; cut off=잘라 내다; both=둘 다
+Q: What is wrong with the man's photos? | *The lighthouse is not in them. | The sisters are not smiling. | They are too dark. | but where is the lighthouse?라고 물었습니다.
+Q: What do we learn about the man's wife? | *She used to take his pictures. | She works at the lighthouse. | She hates photos. | My wife used to do that.에서 지금은 함께 있지 않음을 짐작할 수 있습니다.
+Q: You offer to take someone's photo. What do you say? | *Would you like me to take one of you? | Do you want I photo? | Will you take one of me for you? | Would you like me to + 동사는 "제가 ~해 드릴까요?"입니다.
+R: take our picture / step back / kimchi / where is the lighthouse / one of you, too
+G: 사진 부탁의 표현 :: **Could you take our picture?** / **Could you get the whole building in?** / **Could you take one more, just in case?** / **vertical or horizontal?**(세로·가로) 찍어 준 뒤에는 **Would you like us to take one of you?**로 되돌려 주세요.
+G: Would you like me to …? :: 도움을 제안하는 가장 공손한 틀입니다. **Would you like me to help?** / **Would you like me to open the window?** 받아들일 때는 **That would be great.** / **That's kind of you.**
+
+@@ L77 | B1+ | Plan B | 두 번째 계획 | 80일째 · 날씨 변경 | 가정과 대안, in case
+C: Yuri=g
+X: 비워 둔 하루, 하필 폭우가 쏟아집니다. 유리의 목록은 전부 야외입니다.
+Yuri> It's pouring. | My whole list | is outside! // 비가 쏟아져 | 내 목록 전체가 | 야외야 // 비가 쏟아지네. 내 목록은 전부 야외인데!
+Sora> Good thing | today is | the empty day. // 다행이야 | 오늘이 ~인 게 | 비워 둔 날 // 오늘이 비워 둔 날이라 다행이네.
+Yuri> What does the forecast say? // 일기 예보는 뭐래 // 일기 예보는 뭐래?
+Sora> Rain until four, | then clouds. | There's a seventy percent chance | of more rain tonight. // 네 시까지 비 | 그다음 구름 | 70퍼센트의 확률이 있어 | 오늘 밤 비가 더 올 // 네 시까지 비, 그다음 흐림. 오늘 밤에 또 올 확률이 70퍼센트래.
+Yuri> Should we just | stay in bed? // 우리 그냥 할까 | 침대에 있는 것을 // 그냥 침대에 있을까?
+Sora> We could, | or we could | learn to bake. // 그럴 수도 있어 | 아니면 할 수도 있어 | 빵 굽는 것을 배우다 // 그래도 되고, 아니면 빵 굽는 걸 배워도 되고.
+Yuri> With Ben? | The Ben? // 벤이랑 | 바로 그 벤 // 벤이랑? 말로만 듣던 그 벤?
+Sora> He said | we can use his kitchen | if it rains. // 그가 말했어 | 우리가 그의 주방을 써도 된다고 | 비가 오면 // 비 오면 자기 주방을 써도 된다고 했어.
+Yuri> You planned this! // 언니가 이걸 계획했구나 // 다 계획했던 거네!
+Sora> I made a Plan B, | just in case. // 플랜 B를 만들었지 | 만약을 대비해 // 만약을 대비해서 플랜 B를 짜 뒀지.
+Yuri> Take the big umbrella | in case | the wind picks up. // 큰 우산을 가져가 | 경우에 대비해 | 바람이 세질 // 바람이 세질지 모르니까 큰 우산 가져가.
+Sora> And if the bread | goes wrong? // 그리고 만약 빵이 | 잘못되면 // 빵이 망하면?
+Yuri> Then we go | to Plan C. | We eat Ben's. // 그럼 우리는 가 | 플랜 C로 | 벤의 것을 먹어 // 그럼 플랜 C지. 벤이 만든 걸 먹는 거야.
+Sora> You know what? | You're getting good | at empty days. // 있잖아 | 너 잘하게 되고 있어 | 빈 날을 보내는 것을 // 있잖아, 너 이제 빈 날도 잘 보내네.
+V: pour=퍼붓다; whole=전체의; forecast=일기 예보; chance=확률; stay in bed=침대에 있다; Plan B=차선책; just in case=만약을 대비해; pick up=(바람이) 세지다; go wrong=잘못되다; get good at=~을 잘하게 되다
+Q: Why is the rain not a big problem? | *Today was the day with no plans. | The rain will stop in an hour. | The list is all indoors. | Good thing today is the empty day.라고 했습니다.
+Q: What is Plan B? | *Baking bread in Ben's kitchen | Going back to the lighthouse | Staying in bed all day | 비가 오면 벤의 주방을 쓰기로 미리 이야기해 두었습니다.
+Q: The sky is dark, so you carry an umbrella. What do you say? | *I'll take an umbrella in case it rains. | I'll take an umbrella if it rained. | I'll take an umbrella in the case rain. | in case + 현재형은 "~할지도 모르니까"입니다.
+R: pouring / rain until four / Plan B / big umbrella / Ben's bread
+G: in case와 if의 차이 :: **Take an umbrella in case it rains.**(올지 모르니 미리 가져간다) / **Take an umbrella if it rains.**(비가 오면 그때 가져간다) in case는 준비, if는 조건입니다.
+G: could로 대안 늘어놓기 :: **We could stay in bed, or we could learn to bake.** should보다 부담이 적어 함께 정할 때 좋습니다. 날씨 확률은 **There's a seventy percent chance of rain.**으로 말합니다.
+
+@@ L78 | B1+ | Canceled | 취소됐습니다 | 81일째 · 공항 카운터 | 취소·변경 대처하기
+C: Agent=f; Yuri=g
+X: 폭풍의 끝자락이 공항을 덮쳤습니다. 유리의 비행기 옆에 빨간 글자가 떠 있습니다. CANCELED.
+Yuri> Excuse me. | My flight to Seoul | has been canceled. // 실례합니다 | 제 서울행 비행기가 | 취소됐어요 // 실례합니다. 서울행 비행기가 취소됐어요.
+Agent> I'm sorry | about the trouble. | May I see | your boarding pass? // 죄송합니다 | 불편을 드려 | 볼 수 있을까요 | 탑승권을 // 불편을 드려 죄송합니다. 탑승권 좀 볼 수 있을까요?
+Yuri> What are my options? // 제 선택지가 뭔가요 // 어떤 방법이 있나요?
+Agent> I can put you | on tomorrow's flight | at noon. // 태워 드릴 수 있어요 | 내일 비행기에 | 정오의 // 내일 정오 비행기로 바꿔 드릴 수 있어요.
+Sora> Is there anything | earlier? // 있나요 | 더 이른 것이 // 더 빠른 건 없나요?
+Agent> There's one tonight, | but it has two stops | and takes | thirty-one hours. // 오늘 밤 하나 있어요 | 하지만 두 번 경유해요 | 그리고 걸려요 | 서른한 시간 // 오늘 밤에 있긴 한데 두 번 경유하고 서른한 시간이 걸려요.
+Yuri> Tomorrow at noon | sounds lovely. // 내일 정오가 | 아주 좋게 들리네요 // 내일 정오가 아주 좋네요.
+Sora> Will the airline | pay for a hotel? // 항공사가 하나요 | 호텔비를 내는 것을 // 항공사에서 호텔비를 내 주나요?
+Agent> When it's the weather, | I'm afraid not. | But I can give you | meal vouchers. // 날씨 때문일 때는 | 유감이지만 아니에요 | 하지만 드릴 수 있어요 | 식사권을 // 날씨가 원인이면 안타깝지만 안 됩니다. 대신 식사권은 드릴 수 있어요.
+Yuri> Can I keep | my window seat? // 유지할 수 있나요 | 제 창가 자리를 // 창가 자리는 그대로 되나요?
+Agent> Let me check. | Yes, | twenty-two A. // 확인해 볼게요 | 네 | 22A예요 // 확인해 볼게요. 네, 22A입니다.
+Agent> And your suitcase | is still here. | Do you want it back? // 그리고 가방이 | 아직 여기 있어요 | 돌려받으시겠어요 // 가방은 아직 여기 있어요. 돌려 드릴까요?
+Sora> Yes! | Never leave a suitcase | alone. | Trust me. // 네 | 절대 가방을 두지 마 | 혼자 | 나를 믿어 // 네! 가방은 절대 혼자 두면 안 돼. 내 말 믿어.
+Yuri> So we have | one more night. // 그럼 우리는 있네 | 하룻밤이 더 // 그럼 하룻밤이 더 생겼네.
+Sora> An empty one. | The best kind. // 비어 있는 밤 | 가장 좋은 종류지 // 비어 있는 밤. 제일 좋은 거지.
+V: cancel=취소하다; trouble=불편, 문제; boarding pass=탑승권; option=선택지; stop=경유; airline=항공사; I'm afraid not=유감이지만 아닙니다; meal voucher=식사권; window seat=창가 자리; trust=믿다
+Q: Why doesn't Yuri take tonight's flight? | *It has two stops and takes thirty-one hours. | It is too expensive. | There is no window seat. | 두 번 경유에 서른한 시간이라 내일 정오를 골랐습니다.
+Q: What will the airline give Yuri? | *Meal vouchers | A free hotel room | A new suitcase | 날씨가 원인이라 호텔은 안 되지만 식사권은 준다고 했습니다.
+Q: Your plan is suddenly impossible. What do you ask the staff? | *What are my options? | Who is my option? | Where did my options go? | 감정보다 선택지를 묻는 것이 가장 빠른 길입니다.
+R: canceled / tomorrow at noon / two stops, thirty-one hours / meal vouchers / one more night
+G: 취소되었을 때의 네 문장 :: **My flight has been canceled.** → **What are my options?** → **Is there anything earlier?** → **Will you cover a hotel or meals?** 보상 규정은 나라·항공사·원인에 따라 다르므로 직원에게 확인하고 서면으로 받아 두세요.
+G: has been canceled :: 누가 했는지보다 결과가 중요할 때 수동태를 씁니다. **My flight has been delayed.** / **The meeting has been moved.** / **My order has been canceled.** 안내 방송에서 거의 이 형태로 나옵니다.
+
+@@ L79 | B1+ | Renting a Car | 차 빌리기 | 83일째 · 렌터카 | 조건 확인, 반납 규칙
+C: Agent=m
+X: 유리를 보낸 다음 날, 소라와 벤은 전시에 쓸 유목을 실으러 차를 빌립니다.
+Agent> Hi. | What kind of car | are you looking for? // 안녕하세요 | 어떤 종류의 차를 | 찾으세요 // 안녕하세요. 어떤 차를 찾으세요?
+Sora> Something big enough | for a tree. // 충분히 큰 것이요 | 나무에 // 나무 한 그루 실을 만한 거요.
+Agent> A tree? // 나무요 // 나무요?
+Ben> Driftwood. | For a whale. | It's a long story. // 유목이요 | 고래를 위한 | 긴 이야기예요 // 유목이요. 고래한테 쓸 거예요. 얘기하자면 길어요.
+Agent> Then you want a van. | It's eighty-nine a day, | plus insurance. // 그럼 밴이 필요하시겠네요 | 하루 89달러예요 | 보험료 별도로 // 그럼 밴이 좋겠네요. 하루 89달러에 보험료 별도예요.
+Sora> What does the insurance cover? // 보험은 무엇을 보장하나요 // 보험은 어디까지 되나요?
+Agent> Damage and theft. | You'd pay | the first five hundred | yourself. // 파손과 도난이요 | 내셔야 해요 | 첫 500달러는 | 직접 // 파손이랑 도난이요. 처음 500달러까지는 직접 부담하셔야 하고요.
+Ben> Who's driving? | I don't have | my license with me. // 누가 운전해 | 나는 없어 | 지금 면허증이 // 누가 운전하지? 나 지금 면허증이 없는데.
+Sora> I am. | I have | an international permit. // 내가 | 나는 있어 | 국제 운전면허증이 // 내가 할게. 국제 운전면허증 있어.
+Agent> And your Korean license? | I need both. // 그리고 한국 면허증은요 | 둘 다 필요해요 // 한국 면허증도요? 둘 다 있어야 해요.
+Sora> Here you are. | Do I return it | with a full tank? // 여기 있어요 | 반납하나요 | 기름을 가득 채워서 // 여기요. 기름은 가득 채워서 반납하나요?
+Agent> Yes, | by six tomorrow. | After that, | it's an extra day. // 네 | 내일 여섯 시까지요 | 그 뒤에는 | 하루가 추가돼요 // 네, 내일 여섯 시까지요. 넘으면 하루 요금이 추가됩니다.
+Sora> There's a scratch | on this door. | Can we write that down | before we go? // 긁힌 자국이 있네요 | 이 문에 | 그것을 적어 둘 수 있을까요 | 가기 전에 // 이 문에 긁힌 자국이 있네요. 출발 전에 기록해 둘 수 있을까요?
+Agent> Good eye. | Most people | don't check. // 눈썰미 좋으시네요 | 대부분의 사람은 | 확인하지 않아요 // 눈썰미가 좋으시네요. 다들 잘 안 보시는데.
+Ben> She once saved | ten dollars | with a scratch. // 그녀는 한번 아꼈어요 | 10달러를 | 긁힌 자국으로 // 얘가 긁힌 자국으로 10달러 깎은 적이 있거든요.
+V: driftwood=유목(물에 떠내려온 나무); van=밴; plus=~에 더해; insurance=보험; cover=보장하다; damage=파손; theft=도난; license=면허증; international permit=국제 운전면허증; full tank=가득 찬 기름; return=반납하다; scratch=긁힌 자국
+Q: What does Sora need to show? | *Her international permit and her Korean license | Only her passport | Ben's license | I need both.라고 했습니다. 국제면허증만으로는 부족한 경우가 많습니다.
+Q: What happens if they return the van at eight tomorrow? | *They pay for an extra day. | They get money back. | Nothing happens. | 여섯 시가 넘으면 하루가 추가된다고 했습니다.
+Q: You notice a small dent on a rental car. What should you say? | *Can we write that down before we go? | It was me. Sorry. | I will tell you after the trip. | 출발 전에 기록하고 사진을 찍어 두어야 책임을 피할 수 있습니다.
+R: big enough for a tree / eighty-nine a day / insurance / full tank, by six / a scratch
+G: 빌릴 때 확인할 것 :: **What does the insurance cover?** / **Do I return it with a full tank?** / **What time is it due back?** / **Is there an extra fee for …?** 답은 계약서에서도 확인하세요. 나라와 주마다 면허 규정이 다릅니다.
+G: big enough for … :: **big enough for a tree** / **strong enough for two people** / **cheap enough for me**. enough는 형용사 뒤, for는 대상 앞입니다. 동사를 쓰면 **big enough to carry a tree**입니다.
+
+@@ L80 | B1+ | A Postcard Never Sent | 부치지 않은 엽서 | 84일째 · 엽서 | 여행을 글로 정리하기
+X: 유리가 떠난 빈 침대 위에 엽서 한 장이 남아 있습니다. 소라는 그 뒷면에 답장을 씁니다.
+Sora> Dear Yuri, | You left | a postcard on the bed, | so I'm writing on the back. // 유리에게 | 네가 두고 갔어 | 엽서를 침대 위에 | 그래서 뒷면에 쓰고 있어 // 유리에게. 네가 침대에 엽서를 두고 갔길래 그 뒷면에 쓰고 있어.
+Sora> The house | has been too quiet | since you left. // 집이 | 너무 조용해 | 네가 떠난 뒤로 // 네가 떠난 뒤로 집이 너무 조용해.
+Sora> Biscuit still waits | outside your door. // 비스킷은 아직도 기다려 | 네 방문 밖에서 // 비스킷은 아직도 네 방문 앞에서 기다려.
+~
+Sora> I keep thinking | about the slow train. // 나는 자꾸 생각해 | 느린 기차에 대해 // 자꾸 그 느린 기차가 생각나.
+Sora> You said | it was a waste of time, | and then you were quiet | for two hours. // 너는 말했지 | 시간 낭비라고 | 그러고는 조용했어 | 두 시간 동안 // 시간 낭비라고 하더니 두 시간 동안 말이 없더라.
+Sora> I've never seen you | look out of a window | that long. // 나는 네가 ~하는 걸 본 적이 없어 | 창밖을 내다보는 것을 | 그렇게 오래 // 네가 창밖을 그렇게 오래 보는 건 처음 봤어.
+~
+Sora> We saw one lighthouse, | not thirty-one places. // 우리는 등대 하나를 봤지 | 서른한 곳이 아니라 // 우리는 서른한 곳이 아니라 등대 하나를 봤어.
+Sora> We met a seagull | named Gerald. // 우리는 갈매기를 만났어 | 제럴드라는 이름의 // 제럴드라는 갈매기도 만났고.
+Sora> We burned | two loaves of bread, | and Ben called them | "interesting." // 우리는 태웠어 | 빵 두 덩이를 | 그리고 벤은 그것들을 불렀어 | "흥미롭다"고 // 빵 두 덩이를 태웠는데, 벤은 "흥미롭다"고 했지.
+Sora> In his language, | that means "terrible." // 그의 말로는 | 그것은 "형편없다"는 뜻이야 // 벤의 말로는 "형편없다"는 뜻이야.
+~
+Sora> When you hugged me | at the airport, | you said I looked | different. // 네가 나를 안았을 때 | 공항에서 | 너는 내가 보인다고 했어 | 달라 // 공항에서 나를 안으면서 달라 보인다고 했지.
+Sora> I've been trying | to work out why. // 나는 노력하고 있어 | 이유를 알아내려고 // 왜 그런지 계속 생각해 봤어.
+Sora> Maybe it's because | I've stopped asking | whether I'm doing it right. // 아마 때문일 거야 | 내가 묻기를 멈췄기 | 제대로 하고 있는지를 // 어쩌면 내가 잘하고 있는지 더는 묻지 않게 되어서일지도 몰라.
+Sora> I won't mail this. | I'll put it | in your hand myself, | in eight days. // 나는 이것을 부치지 않을 거야 | 나는 놓을 거야 | 직접 네 손에 | 여드레 뒤에 // 이 엽서는 부치지 않을게. 여드레 뒤에 내가 직접 네 손에 쥐여 줄 거니까.
+V: postcard=엽서; back=뒷면; since=~한 이후로; waste of time=시간 낭비; look out of=~ 밖을 내다보다; named=~라는 이름의; burn=태우다; loaf=(빵) 덩이; hug=안다; work out=알아내다; whether=~인지; mail=부치다
+Q: What does "interesting" mean when Ben says it about bread? | *It is terrible. | It is his favorite. | It is very old. | In his language, that means "terrible."이라고 풀이했습니다.
+Q: Why does Sora think she looks different? | *She has stopped worrying about doing everything right. | She cut her hair. | She learned to drive a van. | 잘하고 있는지 더는 묻지 않게 되었다고 썼습니다.
+Q: Why won't she mail the postcard? | *She will give it to Yuri in person soon. | The post office is too expensive. | She lost the address. | 여드레 뒤에 직접 손에 쥐여 주겠다고 했습니다.
+R: too quiet / slow train / one lighthouse, Gerald / two burned loaves / in eight days
+G: since와 현재완료 :: **The house has been too quiet since you left.** / **I haven't seen her since Monday.** since 뒤는 과거의 한 시점, 앞은 그때부터 지금까지입니다.
+G: 좋은 여행 글의 비결 :: 본 것을 다 적지 않고 장면 하나를 고릅니다. **You were quiet for two hours.**처럼 구체적인 행동이 **It was beautiful.**보다 많은 것을 말해 줍니다. 최근 여행에서 한 장면을 골라 네 문장으로 써 보세요.

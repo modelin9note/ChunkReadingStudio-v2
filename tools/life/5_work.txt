@@ -1,0 +1,237 @@
+## life5 | 일터에서 | At Work | B1 | 자기소개, 부탁, 회의 시간 잡기, 되묻기, 실수 인정, 반대 의견, 전화 메모까지 직장에서 매일 쓰는 영어입니다.
+
+@@ L41 | B1 | Introducing Yourself Again | 다시 하는 자기소개 | 41일째 · 새 팀 | 짧은 자기소개
+C: Dana=f
+X: 소라가 새 전시 팀으로 옮겼습니다. 첫 출근 때는 이름만 겨우 말했지만 이번에는 다릅니다.
+Priya> Everyone, | this is Sora. | She's joining | the whale exhibit team. // 여러분 | 이쪽은 소라예요 | 합류하게 됐어요 | 고래 전시 팀에 // 여러분, 소라 씨예요. 고래 전시 팀에 합류하게 됐어요.
+Sora> Hi, everyone. | I'm Sora Kim. | I design exhibits | at a museum in Busan. // 안녕하세요, 여러분 | 저는 김소라예요 | 저는 전시를 디자인해요 | 부산의 한 박물관에서 // 안녕하세요, 김소라입니다. 부산의 박물관에서 전시 디자인을 하고 있어요.
+Sora> I'm here | on a ninety-day exchange, | so I have | about seven weeks left. // 저는 여기 있어요 | 90일 교환 근무로 | 그래서 저는 있어요 | 약 7주가 남아 // 90일 교환 근무로 왔고, 이제 7주쯤 남았어요.
+Dana> Welcome! | I'm Dana. | I take care of | the lighting. // 환영해요 | 저는 데이나예요 | 저는 맡고 있어요 | 조명을 // 환영해요! 저는 데이나예요. 조명을 맡고 있어요.
+Dana> What did you work on | before this? // 무엇을 작업하셨어요 | 이것 전에는 // 전에는 어떤 일을 하셨어요?
+Sora> Mostly children's exhibits. | Things | you can touch | and climb. // 주로 어린이 전시요 | 것들이요 | 만질 수 있는 | 그리고 올라갈 수 있는 // 주로 어린이 전시요. 만지고 올라탈 수 있는 것들이요.
+Dana> That's exactly | what we need. | Right now, | our whale just hangs there. // 그것이 바로 ~예요 | 우리가 필요한 것 | 지금은 | 우리 고래가 그냥 매달려 있어요 // 그게 바로 우리한테 필요한 거예요. 지금 고래는 그냥 매달려 있기만 하거든요.
+Sora> How big is it? // 그것은 얼마나 커요 // 얼마나 커요?
+Dana> Twelve meters. | We call her Doris. // 12미터요 | 우리는 그녀를 도리스라고 불러요 // 12미터요. 우린 도리스라고 불러요.
+Sora> Nice to meet you, | and nice to meet Doris. // 만나서 반가워요 | 그리고 도리스도 만나서 반가워요 // 만나서 반가워요. 도리스도 반갑고요.
+Priya> If you have any questions, | ask Dana. | She's been here | for eleven years. // 질문이 있으면 | 데이나에게 물어봐요 | 그녀는 여기 있었어요 | 11년 동안 // 궁금한 건 데이나 씨한테 물어보세요. 여기서 11년째 일하고 있거든요.
+Dana> And if you want good coffee, | don't ask me. | Bring your own. // 그리고 좋은 커피를 원하면 | 제게 묻지 마세요 | 직접 가져오세요 // 그리고 맛있는 커피는 저한테 묻지 마세요. 직접 가져오셔야 해요.
+V: join=합류하다; exhibit=전시; whale=고래; exchange=교환 (근무); take care of=~을 맡다; lighting=조명; work on=~을 작업하다; mostly=주로; hang=매달려 있다
+Q: What did Sora mostly design before? | *Exhibits for children | Lights for museums | Coffee machines | Mostly children's exhibits라고 답했습니다.
+Q: Who is Doris? | *The twelve-meter whale | The lighting designer | The museum director | We call her Doris.에서 her는 고래입니다.
+Q: Which introduction tells your job best? | *I design exhibits at a museum. | I am a job of museum. | My work is do design. | 직업은 I + 동사(하는 일) + 장소로 말하면 가장 분명합니다.
+R: whale exhibit team / Busan / seven weeks left / children's exhibits / Doris, twelve meters
+G: 세 문장 자기소개 :: ① 이름 **I'm Sora Kim.** ② 하는 일 **I design exhibits at a museum in Busan.** ③ 지금 여기 있는 이유 **I'm here on a ninety-day exchange.** 직함보다 하는 일을 동사로 말하면 기억에 남습니다.
+G: 상대에게 묻기 :: **What do you do?**(직업) / **What are you working on?**(지금 맡은 일) / **What did you work on before this?**(이전 일). work on의 on을 빠뜨리지 마세요.
+
+@@ L42 | B1 | By the Coffee Machine | 커피 머신 앞에서 | 42일째 · 스몰토크 | 날씨·주말로 말 트기
+X: 커피가 내려지는 40초. 톰과 단둘이 남은 소라에게 가장 긴 40초입니다.
+Tom> Some weather | we're having, | huh? // 대단한 날씨네요 | 우리가 겪고 있는 | 그렇죠 // 날씨 참 대단하죠?
+Sora> I know. | My umbrella | gave up yesterday. // 그러게요 | 제 우산이 | 어제 포기했어요 // 그러게요. 어제 제 우산이 포기 선언을 했어요.
+Tom> Ha! | You need a real raincoat | in this town. // 하하 | 진짜 비옷이 필요해요 | 이 동네에서는 // 하하! 이 동네에선 제대로 된 비옷이 있어야 해요.
+Tom> How was your weekend? // 주말은 어땠어요 // 주말 잘 보냈어요?
+Sora> Really good. | I went | to a jazz concert. | How about yours? // 정말 좋았어요 | 저는 갔어요 | 재즈 공연에 | 당신은요 // 정말 좋았어요. 재즈 공연에 갔거든요. 톰은요?
+Tom> Quiet. | I fixed | the kitchen door. | Then I broke | the kitchen window. // 조용했어요 | 나는 고쳤어요 | 부엌문을 | 그다음 깨뜨렸어요 | 부엌 창문을 // 조용했어요. 부엌문을 고치고 나서 부엌 창문을 깼죠.
+Sora> Oh no! | How did that happen? // 이런 | 어떻게 그런 일이 일어났어요 // 이런! 어쩌다가요?
+Tom> The door | closed very well. | Too well. // 문이 | 아주 잘 닫혔어요 | 너무 잘 // 문이 아주 잘 닫히더라고요. 지나치게 잘.
+Sora> What did your wife say? // 아내분은 뭐라고 하셨어요 // 부인은 뭐라고 하세요?
+Tom> She said, | "Next weekend, | please go fishing." // 그녀는 말했어요 | "다음 주말에는 | 제발 낚시하러 가요" // "다음 주말엔 제발 낚시하러 가요"라더군요.
+Sora> Do you fish often? // 낚시 자주 하세요 // 낚시 자주 하세요?
+Tom> Every chance I get. | Well, | my coffee's ready. // 기회 있을 때마다요 | 자 | 제 커피가 다 됐네요 // 틈만 나면요. 자, 커피가 다 됐네요.
+Tom> Good talking to you, Sora. // 이야기해서 좋았어요, 소라 // 얘기 즐거웠어요, 소라 씨.
+Sora> You too, Tom. | Good luck | with the window. // 저도요, 톰 | 행운을 빌어요 | 창문에 // 저도요, 톰. 창문 잘 고치세요.
+V: umbrella=우산; give up=포기하다; raincoat=비옷; fix=고치다; break=깨뜨리다; go fishing=낚시하러 가다; every chance I get=기회가 될 때마다; good luck with=~이 잘되길 바라요
+Q: What happened to Tom's kitchen window? | *It broke when the door closed too hard. | Rain came through it. | His wife painted it. | 문이 "너무 잘" 닫혀 창문이 깨졌다는 농담입니다.
+Q: How does Sora keep the conversation going? | *She asks questions about Tom's stories. | She talks only about her work. | She waits in silence. | How did that happen? Do you fish often?처럼 상대의 말에서 질문을 뽑습니다.
+Q: How can you end small talk politely? | *Good talking to you. | Stop talking to me. | The talk is finished now. | Good talking to you. 뒤에 돌아설 이유를 하나 붙이면 자연스럽습니다.
+R: umbrella gave up / jazz concert / door and window / go fishing / good talking to you
+G: 스몰토크의 세 박자 :: 답한다(**Really good.**) → 한 가지 덧붙인다(**I went to a jazz concert.**) → 되묻는다(**How about yours?**). 한 단어로만 답하면 대화를 끝내고 싶다는 신호로 들립니다.
+G: Some weather we're having :: 비가 오든 눈이 오든 쓰는 말 트기입니다. 비슷한 말로 **Cold enough for you?** / **Beautiful day, isn't it?**가 있습니다. 답은 **I know.** / **Tell me about it.** 정도면 충분합니다.
+
+@@ L43 | B1 | Could You Give Me a Hand? | 좀 도와줄래요? | 43일째 · 부탁하기 | 부탁의 단계, when you have a minute
+X: 소라는 3미터짜리 고래 꼬리 모형을 혼자 옮기려다 포기했습니다. 부탁도 실력입니다.
+Sora> Hi, Dana. | Are you busy | right now? // 안녕하세요, 데이나 | 바쁘세요 | 지금 // 데이나, 지금 바빠요?
+Dana> A little. | What's up? // 조금요 | 무슨 일이에요 // 조금요. 무슨 일이에요?
+Sora> Could you | give me a hand | when you have a minute? // 해 줄 수 있어요 | 저를 도와주는 것을 | 시간이 잠깐 날 때 // 잠깐 시간 날 때 좀 도와줄 수 있어요?
+Dana> Sure. | With what? // 그럼요 | 무엇을요 // 그럼요. 뭘요?
+Sora> I need to move | the whale's tail | to the second floor. // 저는 옮겨야 해요 | 고래 꼬리를 | 2층으로 // 고래 꼬리를 2층으로 옮겨야 해요.
+Dana> By yourself? | That thing | is three meters long! // 혼자서요 | 그 물건은 | 3미터 길이예요 // 혼자서요? 그거 3미터나 되는데!
+Sora> That's why I'm asking. // 그래서 부탁하는 거예요 // 그래서 부탁하는 거죠.
+Dana> Give me ten minutes. | I have to send | this email first. // 10분만 줘요 | 보내야 해요 | 이 이메일을 먼저 // 10분만요. 이 이메일부터 보내야 해서요.
+Sora> Take your time. | There's no hurry. // 천천히 하세요 | 급하지 않아요 // 천천히 하세요. 급하지 않아요.
+Dana> Should we ask Tom, too? // 톰에게도 부탁할까요 // 톰한테도 부탁할까요?
+Sora> I did. | He said | he'd bring his truck. // 했어요 | 그가 말했어요 | 자기 트럭을 가져오겠다고 // 했어요. 트럭을 가져오겠대요.
+Dana> His truck? | It's inside | the building. // 그의 트럭이요 | 그것은 안에 있잖아요 | 건물 // 트럭이요? 건물 안에서 옮기는 건데요.
+Sora> I didn't want | to say no. | He was so happy | to help. // 저는 원하지 않았어요 | 안 된다고 말하기를 | 그는 정말 기뻐했어요 | 돕게 되어 // 안 된다고 말하기 싫었어요. 돕게 됐다고 정말 좋아하셔서요.
+Dana> Okay, | two people | and one truck. | What could go wrong? // 좋아요 | 두 사람과 | 트럭 한 대 | 무엇이 잘못될 수 있겠어요 // 좋아요, 사람 둘에 트럭 한 대. 설마 잘못되겠어요?
+V: give someone a hand=도와주다; when you have a minute=잠깐 시간 날 때; tail=꼬리; by yourself=혼자서; take your time=천천히 하세요; there's no hurry=급하지 않아요; truck=트럭; go wrong=잘못되다
+Q: What does Sora need help with? | *Moving the whale's tail upstairs | Sending an email | Fixing Tom's truck | 고래 꼬리를 2층으로 옮겨야 합니다.
+Q: Why is Tom's truck not useful? | *They are moving something inside the building. | The truck is broken. | The tail is too short. | It's inside the building.이라는 말에 답이 있습니다.
+Q: You need help, but it is not urgent. What do you say? | *Could you help me when you have a minute? | Help me now or never. | You must help my minute. | when you have a minute은 상대의 일을 존중하는 말입니다.
+R: when you have a minute / whale's tail / second floor / ten minutes / Tom's truck
+G: 부탁의 단계 :: 가벼운 순서대로 **Can you …?** → **Could you …?** → **Would you mind -ing?** → **I was wondering if you could …**. 부탁이 클수록 긴 표현을 씁니다. 앞에 **Are you busy right now?**를 붙이면 더 좋습니다.
+G: when you have a minute :: 급하지 않다는 신호입니다. 급할 때는 **as soon as you can**, 날짜가 있으면 **by Friday, if possible**을 씁니다. 부탁하는 사람이 급한 정도를 분명히 말해 주는 것이 예의입니다.
+
+@@ L44 | B1 | Does Thursday Work? | 목요일 괜찮아요? | 44일째 · 일정 잡기 | How about / Does … work?
+X: 고래 팀 회의 날짜를 잡아야 합니다. 세 사람의 달력이 서로 싸우고 있습니다.
+Priya> We need | an hour together | this week. | When are you free? // 우리는 필요해요 | 함께할 한 시간이 | 이번 주에 | 언제 시간 있어요 // 이번 주에 한 시간 모여야 해요. 언제 시간 돼요?
+Sora> I'm free | Wednesday afternoon. // 저는 비어 있어요 | 수요일 오후에 // 저는 수요일 오후가 비어요.
+Dana> I can't do Wednesday. | I have a dentist appointment. // 저는 수요일은 안 돼요 | 치과 예약이 있어요 // 전 수요일은 안 돼요. 치과 예약이 있거든요.
+Priya> How about | Thursday at ten? // 어때요 | 목요일 열 시는 // 목요일 열 시는 어때요?
+Sora> Ten is a bit tight. | I have a call | until ten thirty. // 열 시는 조금 빠듯해요 | 저는 통화가 있어요 | 열 시 반까지 // 열 시는 좀 빠듯해요. 열 시 반까지 통화가 있어요.
+Priya> Then does eleven work | for everyone? // 그럼 열한 시가 괜찮나요 | 모두에게 // 그럼 열한 시는 다들 괜찮아요?
+Dana> Works for me. // 저는 좋아요 // 전 좋아요.
+Sora> Me, too. | Where should we meet? // 저도요 | 어디서 만날까요 // 저도요. 어디서 모일까요?
+Priya> The big meeting room | is taken. | Let's meet | under the whale. // 큰 회의실은 | 이미 찼어요 | 만나요 | 고래 밑에서 // 큰 회의실은 예약이 찼어요. 고래 밑에서 만나죠.
+Dana> Under Doris? | Is that safe? // 도리스 밑에서요 | 그거 안전해요 // 도리스 밑에서요? 안전한 거예요?
+Priya> She hasn't fallen | in eleven years. // 그녀는 떨어지지 않았어요 | 11년 동안 // 11년 동안 한 번도 안 떨어졌어요.
+Sora> I'll send | a calendar invite. | Thursday, eleven, | under Doris. // 제가 보낼게요 | 일정 초대를 | 목요일, 열한 시 | 도리스 밑 // 제가 일정 초대 보낼게요. 목요일 열한 시, 도리스 밑이요.
+Dana> Something came up last time, | so please send | a reminder, too. // 지난번에 일이 생겼으니 | 보내 주세요 | 알림도 // 지난번엔 갑자기 일이 생겼으니까 알림도 보내 주세요.
+V: free=시간이 있는; appointment=예약, 약속; tight=빠듯한; call=통화; work for=~에게 괜찮다; taken=이미 찬; invite=초대(장); come up=(일이) 생기다; reminder=알림
+Q: When and where is the meeting? | *Thursday at eleven, under the whale | Thursday at ten, in the big room | Wednesday afternoon, at the dentist | 열한 시로 정했고 큰 회의실이 차서 고래 밑에서 만납니다.
+Q: Why can't Sora meet at ten? | *She has a call until ten thirty. | She has a dentist appointment. | She does not work on Thursday. | I have a call until ten thirty.라고 했습니다.
+Q: You need to suggest a time. What do you say? | *How about Friday at two? | How is about Friday two? | Friday is how two? | How about + 시간? 또는 Does Friday at two work?를 씁니다.
+R: an hour together / not Wednesday / Thursday at eleven / under Doris / calendar invite
+G: 시간을 조율하는 말 :: 제안 **How about Thursday?** / 확인 **Does eleven work for everyone?** / 거절 **I can't do Wednesday.** / 빠듯할 때 **Ten is a bit tight.** / 수락 **Works for me.**
+G: something came up :: "일이 생겼다"는 뜻으로, 자세히 말하지 않고 약속을 미룰 때 씁니다. **Something came up. Can we move it to Friday?** 옮기기는 **move**, 미루기는 **push back**, 당기기는 **move up**입니다.
+
+@@ L45 | B1 | Sorry, Could You Say That Again? | 다시 말해 주실래요? | 45일째 · 회의 | 되묻기, 이해 확인
+C: Frank=m
+X: 외부 기술자 프랭크는 아주 빠르게 말합니다. 고개만 끄덕이던 소라가 드디어 손을 듭니다.
+Frank> So we rig the tail, | run a line back, | and we're golden | by Friday. // 그러니까 우리는 꼬리를 매달아요 | 줄을 뒤로 빼요 | 그러면 우리는 아주 좋아요 | 금요일까지 // 그러니까 꼬리 매달고, 줄 하나 뒤로 빼면, 금요일까진 문제없습니다.
+Sora> Sorry, | could you say that again | a little more slowly? // 죄송해요 | 다시 말해 주시겠어요 | 조금 더 천천히 // 죄송하지만 조금 더 천천히 다시 말씀해 주시겠어요?
+Frank> Sure, sure. | We hang the tail first. // 그럼요, 그럼요 | 먼저 꼬리를 걸어요 // 그럼요. 먼저 꼬리를 겁니다.
+Frank> Then we connect | a cable | to the back wall. // 그다음 우리는 연결해요 | 케이블을 | 뒷벽에 // 그다음 케이블을 뒷벽에 연결하고요.
+Sora> I got the first part, | but what does "golden" mean? // 첫 부분은 알겠어요 | 그런데 "골든"이 무슨 뜻이에요 // 앞부분은 알겠는데 "골든"이 무슨 뜻이에요?
+Frank> Oh, | it just means | everything's fine. // 아 | 그것은 그냥 뜻해요 | 모든 것이 괜찮다고 // 아, 그냥 다 잘된다는 뜻이에요.
+Sora> So if I understand correctly, | the tail will be ready | on Friday? // 그러니까 제가 맞게 이해했다면 | 꼬리가 준비될 거죠 | 금요일에 // 그러니까 제가 맞게 이해했다면, 꼬리는 금요일에 완성되는 거죠?
+Frank> By Friday, yes. | Maybe Thursday. // 금요일까지요, 네 | 어쩌면 목요일에요 // 네, 금요일까지요. 목요일에 될 수도 있고요.
+Sora> And can children | hang on it? // 그리고 아이들이 | 거기 매달려도 되나요 // 아이들이 매달려도 되나요?
+Frank> Hang on it? | Absolutely not! // 매달린다고요 | 절대 안 돼요 // 매달려요? 절대 안 되죠!
+Sora> I'm glad I asked. | Our design | shows a child on the tail. // 물어보길 잘했네요 | 저희 디자인은 | 꼬리 위의 아이를 보여 주거든요 // 여쭤보길 잘했네요. 저희 디자인엔 꼬리에 올라탄 아이가 있거든요.
+Priya> Wow. | Sora, | thank you for asking. // 와 | 소라 | 물어봐 줘서 고마워요 // 와. 소라 씨, 물어봐 줘서 고마워요.
+Priya> I didn't understand | "golden," either. // 저도 이해 못 했어요 | "골든"을 // 사실 저도 "골든"이 뭔지 몰랐어요.
+V: hang=걸다, 매달리다; connect=연결하다; cable=케이블; mean=뜻하다; correctly=정확하게; ready=준비된; absolutely not=절대 안 됩니다; glad=기쁜; either=~도 (아니다)
+Q: What does Frank mean by "we're golden"? | *Everything will be fine. | The whale will be painted gold. | The job is expensive. | it just means everything's fine이라고 설명했습니다.
+Q: Why was Sora's question important? | *The design had a child on the tail, which is not safe. | The tail was the wrong color. | Friday was a holiday. | 질문 덕분에 위험한 설계를 미리 발견했습니다.
+Q: Which sentence checks your understanding best? | *So if I understand correctly, it will be ready on Friday? | Yes, yes, okay, yes. | You are difficult to understand. | 이해한 내용을 자기 말로 되풀이하면 오해를 바로 고칠 수 있습니다.
+R: rig the tail / more slowly / "golden" / ready by Friday / can children hang on it
+G: 되묻기 네 가지 :: **Could you say that again?**(전체) / **What does "golden" mean?**(단어) / **I got the first part, but …**(일부) / **So if I understand correctly, …**(확인). 어디를 놓쳤는지 콕 집으면 상대도 답하기 쉽습니다.
+G: 고개만 끄덕이지 않기 :: 못 알아들었을 때 yes라고 하면 나중에 더 큰 오해가 됩니다. **I didn't catch that.** 한마디면 됩니다. 원어민도 회의에서 자주 쓰는 말입니다.
+
+@@ L46 | B1 | That Was My Mistake | 제 실수였어요 | 46일째 · 실수 보고 | 사과 + 해결책
+X: 보내기를 누른 순간, 소라는 숫자 하나가 잘못되었다는 것을 알았습니다.
+Sora> Priya, | I need to | tell you something. // 프리야 | 해야 해요 | 무언가 말하는 것을 // 프리야, 말씀드릴 게 있어요.
+Priya> Sure. | What's going on? // 네 | 무슨 일이에요 // 네, 무슨 일이에요?
+Sora> I made a mistake | in the order | for the floor stickers. // 제가 실수를 했어요 | 주문에서 | 바닥 스티커의 // 바닥 스티커 주문에서 실수를 했어요.
+Sora> We needed fifty. | I ordered | five hundred. // 우리는 50개가 필요했어요 | 저는 주문했어요 | 500개를 // 50개가 필요한데 500개를 주문했어요.
+Priya> Five hundred? | When did you | send the order? // 500개요 | 언제 | 주문을 보냈어요 // 500개요? 주문은 언제 넣었어요?
+Sora> About ten minutes ago. | It was my mistake, | and I'm sorry. // 10분쯤 전이요 | 그것은 제 실수였어요 | 그리고 죄송해요 // 10분쯤 전에요. 제 실수예요. 죄송합니다.
+Sora> I've already called | the company. | They haven't | printed anything yet. // 이미 전화했어요 | 회사에 | 그들은 하지 않았어요 | 아직 아무것도 인쇄하는 것을 // 회사에는 벌써 전화했어요. 아직 인쇄는 안 들어갔대요.
+Priya> Oh, good. | So we can still | change it? // 오, 다행이네요 | 그럼 아직 할 수 있어요 | 그것을 바꾸는 것을 // 오, 다행이네요. 그럼 아직 바꿀 수 있는 거죠?
+Sora> Yes, | if we send | a new form | by noon. | I have it here. // 네 | 보내면요 | 새 양식을 | 정오까지 | 여기 있어요 // 네, 정오까지 새 주문서를 보내면요. 여기 준비했어요.
+Priya> Then there's | no real problem. | Everyone makes mistakes. // 그럼 없네요 | 진짜 문제는 | 누구나 실수해요 // 그럼 별문제 없네요. 누구나 실수는 해요.
+Priya> My first year here, | I ordered a real shark. // 이곳 첫해에 | 저는 진짜 상어를 주문했어요 // 전 첫해에 진짜 상어를 주문했어요.
+Sora> A real one? // 진짜요 // 진짜 상어를요?
+Priya> A very small one. | He lives | in the lobby now. // 아주 작은 것이요 | 그는 살아요 | 지금 로비에 // 아주 작은 거요. 지금 로비에서 살고 있죠.
+V: go on=일어나다; make a mistake=실수하다; order=주문; already=이미; company=회사; print=인쇄하다; form=양식, 주문서; shark=상어; lobby=로비
+Q: What was Sora's mistake? | *She ordered 500 stickers instead of 50. | She ordered a real shark. | She forgot to order stickers. | 50개가 필요한데 0을 하나 더 넣었습니다.
+Q: What did Sora do before telling Priya? | *She called the company. | She went home. | She hid the order form. | I've already called the company.라고 했습니다.
+Q: What makes a good apology at work? | *Say what happened, say sorry, and offer a fix. | Blame the company first. | Wait until someone notices. | 사실 → 사과 → 해결책 순서가 신뢰를 지킵니다.
+R: floor stickers / fifty, five hundred / ten minutes ago / new form by noon / a real shark
+G: 실수를 알리는 순서 :: ① 사실 **I made a mistake in the order.** ② 책임 **It was my mistake, and I'm sorry.** ③ 해결 **I've already called the company.** 변명(**because …**)은 묻기 전에는 길게 하지 않습니다.
+G: already와 yet :: **I've already called them.**(벌써 했다) / **They haven't printed it yet.**(아직 안 했다) / **Have you called them yet?**(벌써 했니?) already는 가운데, yet은 끝에 옵니다.
+
+@@ L47 | B1 | I See It Differently | 저는 다르게 봐요 | 47일째 · 의견 차이 | 정중하게 반대하기
+X: 고래 전시실의 벽 색을 두고 데이나와 소라의 생각이 다릅니다.
+Dana> I think | the walls | should be black. | It'll look dramatic. // 제 생각에는 | 벽이 | 검은색이어야 해요 | 극적으로 보일 거예요 // 벽은 검은색이 좋을 것 같아요. 극적으로 보일 거예요.
+Sora> I see your point. | Black would make | Doris look bigger. // 무슨 말인지 알겠어요 | 검은색은 만들 거예요 | 도리스를 더 커 보이게 // 무슨 말씀인지 알겠어요. 검은색이면 도리스가 더 커 보이겠죠.
+Sora> But I see it | a little differently. // 하지만 저는 그것을 봐요 | 조금 다르게 // 하지만 전 생각이 조금 달라요.
+Dana> Go ahead. // 말해 봐요 // 말해 봐요.
+Sora> Our visitors | are mostly children. | Dark rooms | can scare them. // 우리 방문객은 | 대부분 아이들이에요 | 어두운 방은 | 그들을 무섭게 할 수 있어요 // 관람객이 대부분 아이들이잖아요. 방이 어두우면 무서워할 수 있어요.
+Dana> Hmm, | that's true. | But a bright room | looks like a hospital. // 음 | 그건 사실이에요 | 하지만 밝은 방은 | 병원처럼 보여요 // 음, 그건 그래요. 그런데 방이 밝으면 병원 같아 보여요.
+Sora> What if | we use dark blue | instead of black? // ~하면 어떨까요 | 우리가 진한 파랑을 쓰면 | 검은색 대신 // 검은색 대신 진한 파란색을 쓰면 어떨까요?
+Sora> Then we could add | soft lights | near the floor. // 그다음 더할 수 있어요 | 부드러운 조명을 | 바닥 가까이에 // 그리고 바닥 쪽에 은은한 조명을 넣는 거예요.
+Dana> Like the bottom | of the sea. // 바닥처럼이요 | 바다의 // 바닷속 바닥처럼요.
+Sora> Exactly. | Dark enough for you, | bright enough for the kids. // 바로 그거예요 | 당신에게는 충분히 어둡고 | 아이들에게는 충분히 밝게 // 바로 그거예요. 데이나한텐 충분히 어둡고, 아이들한텐 충분히 밝게요.
+Dana> I still like black. | But your idea | is better | for this room. // 나는 여전히 검은색이 좋아요 | 하지만 당신 생각이 | 더 나아요 | 이 방에는 // 전 여전히 검은색이 좋지만, 이 방에는 소라 씨 생각이 더 낫네요.
+Sora> Thank you. | We can keep black | for your office. // 고마워요 | 검은색은 남겨 둘 수 있어요 | 당신 사무실용으로 // 고마워요. 검은색은 데이나 사무실에 쓰면 되죠.
+V: dramatic=극적인; point=요점; differently=다르게; go ahead=계속하세요; visitor=방문객; scare=무섭게 하다; what if=~하면 어떨까?; instead of=~ 대신에; bottom=바닥
+Q: Why doesn't Sora want black walls? | *Dark rooms can scare children. | Black paint is too expensive. | Doris is also black. | 관람객 대부분이 아이들이라는 이유를 들었습니다.
+Q: What do they finally choose? | *Dark blue walls with soft lights near the floor | White walls like a hospital | Black walls with no lights | 두 사람의 바람을 모두 담은 절충안입니다.
+Q: You disagree with a coworker. What is a good first sentence? | *I see your point, but I see it a little differently. | You are wrong again. | No. Next question. | 먼저 상대의 생각을 인정한 뒤 다른 의견을 말합니다.
+R: black walls / I see your point / children, dark rooms / dark blue / bottom of the sea
+G: 반대의 세 단계 :: 인정 **I see your point.** → 다른 생각 **But I see it a little differently.** → 대안 **What if we use dark blue instead?** 대안 없는 반대는 그냥 거절로 들립니다.
+G: What if …? :: 새 생각을 부담 없이 던집니다. **What if we start earlier?** / **What if we ask Tom?** 결정이 아니라 상상이므로 상대도 편하게 답할 수 있습니다. 끝을 살짝 올려 읽습니다.
+
+@@ L48 | B1 | Can I Take a Message? | 메모 남겨 드릴까요? | 48일째 · 업무 전화 | 전화 받기, 메모 확인
+C: Caller=m
+X: 사무실에 아무도 없는데 전화가 울립니다. 소라는 심호흡을 하고 수화기를 듭니다.
+Sora> Sea Museum, | exhibit office. | This is Sora speaking. // 바다 박물관 | 전시실입니다 | 저는 소라입니다 // 바다 박물관 전시팀 소라입니다.
+Caller> Hello. | May I speak | to Priya Shah, please? // 안녕하세요 | 통화할 수 있을까요 | 프리야 샤 씨와 // 안녕하세요. 프리야 샤 씨 계신가요?
+Sora> I'm afraid | she's in a meeting. | Can I take a message? // 유감이지만 | 그녀는 회의 중이에요 | 메모를 남겨 드릴까요 // 지금 회의 중이세요. 메모 남겨 드릴까요?
+Caller> Yes, please. | This is Martin Webb | from City Paint. // 네, 부탁해요 | 저는 마틴 웹입니다 | 시티 페인트의 // 네, 부탁드려요. 시티 페인트의 마틴 웹입니다.
+Sora> Could you spell | your last name? // 철자를 말해 주시겠어요 | 성의 // 성의 철자를 불러 주시겠어요?
+Caller> W, E, double B. // W, E, B 두 개요 // W, E, B, B요.
+Sora> Thank you. | And what is it about? // 고맙습니다 | 그리고 무엇에 관한 건가요 // 감사합니다. 어떤 용건이세요?
+Caller> The dark blue paint | will be two days late. // 진한 파란색 페인트가 | 이틀 늦을 거예요 // 진청색 페인트가 이틀 늦어질 것 같습니다.
+Sora> Two days late. | So it will arrive | on the ninth? // 이틀 늦게 | 그럼 도착하는 거죠 | 9일에 // 이틀 늦는다고요. 그럼 9일에 도착하는 거죠?
+Caller> That's right. | Please have her | call me back. // 맞아요 | 그녀가 하게 해 주세요 | 제게 다시 전화하도록 // 맞습니다. 전화 좀 달라고 전해 주세요.
+Sora> Does she | have your number? // 그녀가 | 당신 번호를 가지고 있나요 // 프리야 씨가 번호를 알고 계신가요?
+Caller> She does. | Thanks for your help. // 가지고 있어요 | 도와주셔서 고마워요 // 네. 도와주셔서 감사합니다.
+Sora> I'll give her | the message. | Goodbye. // 전해 드릴게요 | 메시지를 | 안녕히 계세요 // 전해 드리겠습니다. 안녕히 계세요.
+Sora> I did it! | A whole phone call, | and nobody noticed | my shaking hands. // 해냈다 | 전화 한 통을 온전히 | 그리고 아무도 몰랐어 | 내 떨리는 손을 // 해냈다! 전화 한 통을 끝까지. 손 떨리는 건 아무도 모를 거야.
+V: this is … speaking=(전화) 저는 ~입니다; be in a meeting=회의 중이다; take a message=메모를 받다; spell=철자를 말하다; last name=성; late=늦은; call back=다시 전화하다; notice=알아차리다; shaking=떨리는
+Q: What is the message for Priya? | *The dark blue paint will arrive on the ninth. | The paint is the wrong color. | Martin wants to visit the museum. | 페인트가 이틀 늦어 9일에 도착한다는 내용입니다.
+Q: What should Priya do? | *Call Martin back | Cancel the paint | Spell her name | Please have her call me back.이라고 부탁했습니다.
+Q: The person your caller wants is busy. What do you say? | *Can I take a message? | Can I make a massage? | Can I message to take? | take a message는 메모를 받아 적다, leave a message는 메모를 남기다입니다.
+R: in a meeting / Martin Webb, City Paint / dark blue paint / the ninth / call back
+G: 전화의 기본 문장 :: 받을 때 **This is Sora speaking.** / 바꿔 달라고 할 때 **May I speak to Priya?** / 없을 때 **I'm afraid she's in a meeting.** / 메모 **Can I take a message?** 전화에서는 I am 대신 **This is**를 씁니다.
+G: 숫자와 이름은 꼭 되풀이 :: **Two days late. So it will arrive on the ninth?** 들은 내용을 바꿔 말해 확인하세요. 철자는 **B as in boy, V as in Victor**처럼 단어를 들어 구분합니다.
+
+@@ L49 | B1 | You Did a Great Job | 정말 잘했어요 | 49일째 · 칭찬 | 칭찬하고 칭찬받기
+X: 고래 전시실의 시험 공개일. 페인트가 오기 전이라 벽에는 파란 종이를 붙였지만, 아이들은 바닥에 누워 천장을 올려다봅니다.
+Priya> Sora, look at them. | Nobody wants to leave. // 소라, 저들을 봐요 | 아무도 떠나고 싶어 하지 않아요 // 소라 씨, 저 아이들 좀 봐요. 아무도 안 가려고 해요.
+Sora> They're lying | on the floor! // 그들이 누워 있어요 | 바닥에 // 바닥에 누워 있네요!
+Priya> You did a great job | on this room. // 정말 잘했어요 | 이 방에서 // 이 방 정말 잘 만들었어요.
+Sora> Oh, no, no. | I didn't do much. // 오, 아니에요 | 저는 한 게 많지 않아요 // 아, 아니에요. 별로 한 게 없어요.
+Priya> Sora. | When someone says | "great job," | just say "thank you." // 소라 | 누군가 말하면 | "잘했어요"라고 | 그냥 "고맙습니다"라고 해요 // 소라 씨. 누가 "잘했어요"라고 하면 그냥 "고맙습니다"라고 하면 돼요.
+Sora> Is it rude | to say no? // 무례한가요 | 아니라고 말하는 것이 // 아니라고 하면 실례인가요?
+Priya> Not rude, | but it sounds like | I'm wrong. // 무례하진 않아요 | 하지만 들려요 | 제가 틀린 것처럼 // 실례는 아닌데, 제가 틀렸다는 말처럼 들려요.
+Sora> I see. | In Korea, | we often say no | to be modest. // 그렇군요 | 한국에서는 | 자주 아니라고 말해요 | 겸손하려고 // 그렇군요. 한국에서는 겸손의 뜻으로 아니라고 할 때가 많거든요.
+Priya> That's lovely. | But try it once. | You did | a great job, Sora. // 그거 멋지네요 | 하지만 한번 해 봐요 | 당신은 했어요 | 정말 잘, 소라 // 멋진 문화네요. 그래도 한번 해 봐요. 정말 잘했어요, 소라 씨.
+Sora> Thank you. | I worked hard on it, | and I'm proud of it. // 고맙습니다 | 열심히 했어요 | 그리고 자랑스러워요 // 고맙습니다. 열심히 했고, 뿌듯해요.
+Priya> There you go! // 바로 그거예요 // 바로 그거예요!
+Sora> And Dana's lights | are beautiful. | I couldn't do it | without her. // 그리고 데이나의 조명이 | 아름다워요 | 저는 못 했을 거예요 | 그녀 없이는 // 그리고 데이나 조명이 정말 예뻐요. 데이나 없이는 못 했을 거예요.
+Dana> Thank you. | See, Sora? | It's easy. // 고마워요 | 봤죠, 소라 | 쉬워요 // 고마워요. 봤죠, 소라 씨? 쉽잖아요.
+V: lie=눕다; do a great job=아주 잘하다; rude=무례한; sound like=~처럼 들리다; modest=겸손한; lovely=아주 좋은; be proud of=~을 자랑스러워하다; there you go=바로 그거예요; without=~ 없이
+Q: What does Priya tell Sora to do when someone praises her? | *Say "thank you." | Say "no, no." | Say nothing. | just say "thank you"라고 조언했습니다.
+Q: Why does Sora say "I didn't do much"? | *She wants to be modest. | She was not at work. | She does not like the room. | we often say no to be modest라고 설명했습니다.
+Q: Your friend cooked a great dinner. What do you say? | *You did a great job on this dinner! | You are a great job! | This dinner did you well! | do a great job on + 결과물로 칭찬합니다.
+R: lying on the floor / great job / I didn't do much / just say thank you / proud of it
+G: 칭찬에 답하기 :: **Thank you.** / **Thank you, I worked hard on it.** / **Thanks, that means a lot.** 부정하는 대신 고마움을 말하고, 함께한 사람에게 공을 돌리면(**I couldn't do it without her.**) 겸손도 전해집니다.
+G: 구체적으로 칭찬하기 :: **Good job!**보다 **You did a great job on the lights.** / **I love how you used blue.**처럼 무엇이 좋았는지 짚으면 진심이 느껴집니다. love와 great에 힘을 싣습니다.
+
+@@ L50 | B1 | Running Late | 조금 늦을 것 같아요 | 51일째 · 메시지 | 지각·결근 알리는 문자
+X: 핼러윈이 지난 월요일 아침. 소라의 휴대전화로 하루치 메시지가 오갑니다.
+Sora> Hi, Priya. | I'm running | about twenty minutes late. // 안녕하세요, 프리야 | 저는 늦고 있어요 | 20분쯤 // 프리야, 저 20분쯤 늦을 것 같아요.
+Sora> The bus broke down | on Mill Road. // 버스가 고장 났어요 | 밀 로드에서 // 밀 로드에서 버스가 고장 났어요.
+Priya> No worries. | Are you okay? // 걱정 마요 | 괜찮아요 // 괜찮아요. 별일 없죠?
+Sora> Yes, I'm walking now. | Could you start | without me? // 네, 지금 걷고 있어요 | 시작해 주시겠어요 | 저 없이 // 네, 지금 걸어가고 있어요. 저 빼고 먼저 시작해 주시겠어요?
+Priya> Sure. | I'll save you a seat | and a doughnut. // 그럼요 | 자리를 맡아 둘게요 | 그리고 도넛도 // 그럴게요. 자리랑 도넛 맡아 둘게요.
+~
+Dana> Good morning, all. | I won't be in today. | I have a fever. // 안녕하세요, 여러분 | 저는 오늘 못 가요 | 열이 있어요 // 다들 안녕하세요. 저 오늘 못 나가요. 열이 나서요.
+Sora> Oh no. | Get some rest. | I'll cover | your two o'clock tour. // 이런 | 좀 쉬세요 | 제가 대신할게요 | 당신의 두 시 투어를 // 이런. 푹 쉬세요. 두 시 투어는 제가 대신할게요.
+Dana> You're the best. | The notes are | on my desk, | under the pumpkin. // 당신이 최고예요 | 메모는 있어요 | 제 책상 위에 | 호박 밑에 // 최고예요. 메모는 책상 위 호박 밑에 있어요.
+~
+Tom> Does anyone know | why there's a pumpkin | on Doris? // 누구 아는 사람 있어요 | 왜 호박이 있는지 | 도리스 위에 // 도리스 위에 왜 호박이 있는지 아는 사람?
+Priya> It was Halloween, Tom. // 핼러윈이었잖아요, 톰 // 핼러윈이었잖아요, 톰.
+Tom> I know. | But she's | four meters | off the ground. // 알아요 | 하지만 그녀는 있어요 | 4미터 | 땅에서 떨어져 // 알죠. 그런데 도리스는 바닥에서 4미터 위에 있잖아요.
+Sora> I just got in. | I didn't do it. | Nice hat, though. // 저 방금 도착했어요 | 저는 안 했어요 | 그래도 멋진 모자네요 // 방금 도착했어요. 제가 한 거 아니에요. 그래도 모자 멋지네요.
+Priya> Meeting in five, | everyone. | Bring the ladder. // 5분 뒤 회의예요 | 여러분 | 사다리 가져오세요 // 다들 5분 뒤에 회의예요. 사다리 가져오세요.
+V: run late=늦어지다; break down=고장 나다; no worries=괜찮아요; save=남겨 두다; be in=출근해 있다; fever=열; cover=대신 맡다; pumpkin=호박; off the ground=땅에서 떨어진; ladder=사다리
+Q: Why is Sora late? | *Her bus broke down. | She has a fever. | She was making a pumpkin hat. | The bus broke down on Mill Road.라고 알렸습니다.
+Q: What will Sora do for Dana? | *Lead her two o'clock tour | Bring her medicine | Clean her desk | I'll cover your two o'clock tour.에서 cover는 "대신 맡다"입니다.
+Q: You will be ten minutes late. What do you text? | *I'm running about ten minutes late. | I'm running ten minutes in the street. | I late ten minutes run. | running late는 뛰는 것이 아니라 "예정보다 늦어지고 있다"입니다.
+R: twenty minutes late / bus broke down / fever, two o'clock tour / pumpkin on Doris / bring the ladder
+G: 늦을 때의 메시지 :: ① 얼마나 **I'm running about 20 minutes late.** ② 이유 한 줄 **The bus broke down.** ③ 부탁 **Could you start without me?** 상대가 가장 알고 싶은 것은 이유보다 도착 시간입니다.
+G: 문자에서 줄이는 말 :: 친한 사이에는 주어를 떼고 **Running late.** / **Be there in five.** / **Just got in.**이라고 씁니다. 상사에게 쓰는 첫 메시지에서는 완전한 문장이 안전합니다.

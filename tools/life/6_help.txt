@@ -1,0 +1,262 @@
+## life6 | 아플 때와 곤란할 때 | Health and Help | B1 | 약국, 진료 예약, 증상 설명, 처방 약, 치과, 부상, 분실 신고까지 도움이 필요할 때 쓰는 영어입니다. 의학 조언이 아니라 말하기 연습용 대화입니다.
+
+@@ L51 | B1 | At the Pharmacy | 약국에서 | 52일째 · 약국 | 증상 말하기, I've had … since
+C: Pharmacist=f
+X: 데이나의 감기가 소라에게 옮아왔습니다. 목소리가 개구리 같습니다.
+Pharmacist> Hello. | Can I help you | find something? // 안녕하세요 | 도와드릴까요 | 무언가 찾는 것을 // 안녕하세요. 찾으시는 거 있으세요?
+Sora> Yes. | I need something | for a cold. // 네 | 무언가 필요해요 | 감기에 맞는 // 네, 감기약이 필요해요.
+Pharmacist> What are your symptoms? // 증상이 무엇인가요 // 증상이 어떠세요?
+Sora> I have a sore throat | and a runny nose. // 목이 아파요 | 그리고 콧물이 나요 // 목이 아프고 콧물이 나요.
+Pharmacist> How long | have you had them? // 얼마나 오래 | 그런 증상이 있었나요 // 언제부터 그러셨어요?
+Sora> Since yesterday morning. // 어제 아침부터요 // 어제 아침부터요.
+Pharmacist> Any fever or cough? // 열이나 기침은요 // 열이나 기침은요?
+Sora> A little cough, | but no fever. // 기침 조금이요 | 하지만 열은 없어요 // 기침은 조금 나는데 열은 없어요.
+Pharmacist> Are you taking | any other medicine? | Any allergies? // 드시고 있나요 | 다른 약을 | 알레르기는요 // 다른 약 드시는 거 있으세요? 알레르기는요?
+Sora> No medicine, | no allergies. // 약도 없고 | 알레르기도 없어요 // 먹는 약도 없고 알레르기도 없어요.
+Pharmacist> Then this one | should help. | Read the label | before you take it. // 그럼 이것이 | 도움이 될 거예요 | 라벨을 읽으세요 | 드시기 전에 // 그럼 이게 도움이 될 거예요. 드시기 전에 설명서를 꼭 읽으세요.
+Sora> Will it | make me sleepy? // 그것이 ~할까요 | 저를 졸리게 만들 // 졸리나요?
+Pharmacist> It might. | Don't drive | after you take it. // 그럴 수 있어요 | 운전하지 마세요 | 먹고 나서 // 그럴 수 있어요. 드시고 운전은 하지 마세요.
+Sora> No problem. | I only drive | my housemate crazy. // 문제없어요 | 저는 ~만 해요 | 하우스메이트를 미치게 만드는 것 // 괜찮아요. 전 하우스메이트 속만 태우거든요.
+Pharmacist> If it's not better | in a few days, | see a doctor. // 나아지지 않으면 | 며칠 안에 | 의사를 만나세요 // 며칠 지나도 낫지 않으면 병원에 가 보세요.
+V: pharmacist=약사; cold=감기; symptom=증상; sore throat=목 아픔; runny nose=콧물; cough=기침; medicine=약; allergy=알레르기; label=라벨, 설명서; sleepy=졸린; drive someone crazy=~을 미치게 하다
+Q: Which symptoms does Sora have? | *A sore throat, a runny nose, and a little cough | A high fever and a headache | A stomachache and a cough | 목 아픔, 콧물, 약간의 기침이 있고 열은 없습니다.
+Q: Why does the pharmacist say not to drive? | *The medicine might make her sleepy. | Driving is bad for a sore throat. | The pharmacy is closed at night. | It might. Don't drive after you take it.라고 했습니다.
+Q: Your headache began on Monday and you still have it. What do you say? | *I've had a headache since Monday. | I had a headache until Monday. | I have a headache at Monday ago. | 시작 시점부터 지금까지는 have had … since입니다.
+R: a cold / sore throat, runny nose / since yesterday / no allergies / sleepy, don't drive
+G: 증상은 have로 말합니다 :: **I have a sore throat.** / **I have a fever.** / **I have a stomachache.** 언제부터인지는 **I've had it since Monday.** / **for three days.**로 덧붙입니다. "목이 아파요"를 My neck hurts라고 하면 목 바깥쪽(뒷덜미)이 아프다는 뜻입니다.
+G: 약국에서 꼭 나오는 질문 :: **Are you taking any other medicine?** / **Any allergies?** / **Are you pregnant?** 답을 미리 준비해 두세요. 약의 용량과 간격은 듣고 끝내지 말고 라벨을 직접 확인하는 것이 안전합니다.
+
+@@ L52 | B1 | Making an Appointment | 진료 예약 전화 | 53일째 · 병원 전화 | the earliest, 예약 잡기
+C: Receptionist=f
+X: 이틀이 지나도 목은 더 아프고 이제 열까지 납니다. 소라는 동네 의원에 전화합니다.
+Receptionist> Hill Street Clinic. | Good morning. // 힐 스트리트 의원입니다 | 안녕하세요 // 힐 스트리트 의원입니다. 안녕하세요.
+Sora> Good morning. | I'd like to | make an appointment. // 안녕하세요 | 하고 싶어요 | 예약하는 것을 // 안녕하세요. 진료 예약을 하고 싶어요.
+Receptionist> Have you been here before? // 전에 오신 적 있으세요 // 저희 병원에 오신 적 있으세요?
+Sora> No, | this is my first visit. // 아니요 | 이번이 첫 방문이에요 // 아니요, 처음이에요.
+Receptionist> What seems to be | the problem? // ~인 것 같으세요 | 문제가 // 어디가 불편하세요?
+Sora> My throat | is getting worse, | and now I have a fever. // 목이 | 점점 나빠져요 | 그리고 이제 열이 있어요 // 목이 점점 더 아프고 이제 열도 나요.
+Receptionist> How high is it? // 그것이 얼마나 높나요 // 열이 몇 도예요?
+Sora> Thirty-eight point five. | In Celsius. // 38.5요 | 섭씨로 // 38.5도요. 섭씨로요.
+Receptionist> So about a hundred and one. | Are you having | any trouble breathing? // 그럼 약 101도네요 | 있으신가요 | 숨쉬기 어려움이 // 화씨로 101도쯤이네요. 숨쉬기 힘드신가요?
+Sora> No, I can breathe fine. | It just hurts | to swallow. // 아니요, 숨은 잘 쉬어요 | 그냥 아파요 | 삼키는 것이 // 아니요, 숨은 괜찮아요. 삼킬 때만 아파요.
+Receptionist> The earliest I have | is two fifteen today. // 제가 가진 가장 이른 것은 | 오늘 2시 15분이에요 // 가장 빠른 시간은 오늘 2시 15분이에요.
+Sora> I'll take it. | Do you accept | travel insurance? // 그걸로 할게요 | 받으시나요 | 여행자 보험을 // 그 시간으로 할게요. 여행자 보험도 되나요?
+Receptionist> You pay first, | and we give you | the papers | for your claim. // 먼저 내세요 | 그리고 저희가 드려요 | 서류를 | 청구를 위한 // 먼저 결제하시면 보험 청구용 서류를 드려요.
+Receptionist> Please come | fifteen minutes early | to fill out a form. // 오세요 | 15분 일찍 | 양식을 작성하러 // 서류 작성하셔야 하니 15분 일찍 와 주세요.
+Sora> Two o'clock, then. | Thank you so much. // 그럼 두 시요 | 정말 감사합니다 // 그럼 두 시에 갈게요. 정말 감사합니다.
+V: clinic=의원; make an appointment=예약하다; get worse=나빠지다; breathe=숨 쉬다; swallow=삼키다; earliest=가장 이른; accept=받다; insurance=보험; claim=(보험) 청구
+Q: What time should Sora arrive? | *Two o'clock | Two fifteen | Two thirty | 예약은 2시 15분이지만 15분 일찍 오라고 했습니다.
+Q: How will Sora pay? | *She pays first and gets papers for insurance. | The clinic calls her insurance company. | She does not need to pay. | You pay first, and we give you the papers for your claim.이라고 했습니다.
+Q: Your cough is stronger than yesterday. What do you say? | *It's getting worse. | It's getting worst than. | It's going bad to me. | get + 비교급은 변화입니다. 나아질 때는 It's getting better.입니다.
+R: first visit / throat worse, fever / thirty-eight point five / two fifteen / fifteen minutes early
+G: It hurts to + 동사 :: 어떤 동작이 아픈지 말합니다. **It hurts to swallow.** / **It hurts to walk.** / **It hurts when I breathe in.** 의사에게 가장 쓸모 있는 정보입니다.
+G: the earliest I have :: 예약 전화에서 직원이 자주 쓰는 말입니다. 더 빨리 원하면 **Do you have anything sooner?**, 다른 날이 좋으면 **Is there anything on Friday?** 호흡 곤란이나 가슴 통증처럼 급한 증상은 예약이 아니라 응급 전화(미국 911)를 해야 합니다.
+
+@@ L53 | B1 | What Seems to Be the Problem? | 어디가 불편하세요? | 53일째 · 진료실 | 통증 묘사, 검사 듣기
+C: Doctor=m
+X: 두 시 십오 분. 소라는 외워 온 문장들을 머릿속으로 되풀이합니다.
+Doctor> Hi, Sora. | I'm Dr. Reed. | Tell me | what's going on. // 안녕하세요, 소라 씨 | 저는 리드 의사예요 | 말해 주세요 | 무슨 일인지 // 안녕하세요, 소라 씨. 의사 리드입니다. 어떻게 아프신지 말씀해 주세요.
+Sora> My throat | really hurts. | It started | three days ago. // 목이 | 정말 아파요 | 시작됐어요 | 사흘 전에 // 목이 정말 아파요. 사흘 전부터요.
+Doctor> Is it | a sharp pain | or a dull pain? // 그것은 ~인가요 | 날카로운 통증 | 아니면 둔한 통증 // 찌르듯이 아픈가요, 묵직하게 아픈가요?
+Sora> Sharp, | especially when I swallow. | It feels | like broken glass. // 날카로워요 | 특히 삼킬 때요 | 느껴져요 | 깨진 유리처럼 // 찌르는 것 같아요, 특히 삼킬 때요. 깨진 유리를 삼키는 것 같아요.
+Doctor> That's a good description. | Open wide | and say "ah." // 좋은 설명이에요 | 크게 벌리세요 | 그리고 "아" 하세요 // 설명을 잘하시네요. 입 크게 벌리고 "아" 하세요.
+Sora> Aaah. // 아아 // 아아.
+Doctor> It's quite red. | I'd like to | do a quick test. // 꽤 빨갛네요 | 하고 싶어요 | 빠른 검사를 // 많이 빨갛네요. 간단한 검사를 해 볼게요.
+Sora> Will it hurt? // 아플까요 // 아픈가요?
+Doctor> No. | It tickles | for a second. // 아니요 | 간지러워요 | 잠깐 // 아니요. 잠깐 간지러워요.
+~
+Doctor> Okay, | the test is positive. | You have strep throat. // 자 | 검사가 양성이에요 | 연쇄상구균 인두염이에요 // 검사 결과 양성이네요. 연쇄상구균 인두염입니다.
+Sora> Is that serious? // 그것은 심각한가요 // 심각한 건가요?
+Doctor> It's common, | and we can treat it. | You'll need | an antibiotic. // 흔해요 | 그리고 치료할 수 있어요 | 필요할 거예요 | 항생제가 // 흔한 병이고 치료할 수 있어요. 항생제를 드셔야 해요.
+Doctor> Are you allergic | to any medicine? // 알레르기가 있나요 | 어떤 약에 // 약 알레르기 있으세요?
+Sora> Not that I know of. | Can I go to work? // 제가 아는 한은 없어요 | 일하러 가도 되나요 // 제가 알기로는 없어요. 출근해도 되나요?
+Doctor> Stay home tomorrow. | It spreads easily. // 내일은 집에 계세요 | 쉽게 퍼져요 // 내일은 집에서 쉬세요. 잘 옮거든요.
+Sora> Then please | write that down. | My whale | is waiting for me. // 그럼 부탁해요 | 그것을 적어 주세요 | 제 고래가 | 저를 기다리고 있어서요 // 그럼 그 말씀 좀 적어 주세요. 제 고래가 기다리고 있거든요.
+V: sharp=날카로운; dull=둔한; pain=통증; especially=특히; description=묘사; test=검사; tickle=간지럽다; positive=양성의; strep throat=연쇄상구균 인두염; treat=치료하다; antibiotic=항생제; spread=퍼지다
+Q: How does Sora describe her pain? | *It is sharp, like broken glass. | It is dull and always the same. | It comes only at night. | 삼킬 때 깨진 유리 같다고 표현했습니다.
+Q: Why should Sora stay home tomorrow? | *The illness spreads easily. | The clinic wants to test her again. | Her whale is at home. | It spreads easily.가 이유입니다.
+Q: Someone asks if you have an allergy and you don't think so. What do you say? | *Not that I know of. | I know not of that. | Not I know that of. | "제가 아는 한은 없어요"라는 뜻으로 통째로 외웁니다.
+R: three days ago / sharp, broken glass / quick test / strep throat, antibiotic / stay home tomorrow
+G: 통증을 나타내는 말 :: **sharp**(찌르는) / **dull**(묵직한) / **burning**(화끈거리는) / **throbbing**(욱신거리는) / **It comes and goes.**(나았다 아팠다 한다). 정도는 **on a scale of one to ten**으로 묻습니다. **About a six.**처럼 답하세요.
+G: 진료실의 세 질문 준비하기 :: **When did it start?** → **It started three days ago.** / **Where does it hurt?** → **Right here.** / **What makes it worse?** → **It gets worse when I swallow.** 가기 전에 세 답을 미리 적어 두면 훨씬 편합니다.
+
+@@ L54 | B1 | Twice a Day with Food | 하루 두 번, 식사와 함께 | 53일째 · 처방 약 | 복용법 듣고 확인하기
+C: Pharmacist=f
+X: 처방전을 들고 다시 약국으로. 이번에는 설명을 하나도 놓치지 않기로 합니다.
+Sora> Hi again. | I'm here to pick up | a prescription. // 또 왔어요 | 찾으러 왔어요 | 처방 약을 // 또 왔어요. 처방 약 찾으러 왔어요.
+Pharmacist> The frog voice! | Name and date of birth, please? // 개구리 목소리시군요 | 성함과 생년월일이요 // 개구리 목소리 손님이시네요! 성함과 생년월일이요?
+Sora> Sora Kim. | April ninth, | nineteen ninety-three. // 김소라요 | 4월 9일 | 1993년이요 // 김소라, 1993년 4월 9일이요.
+Pharmacist> Thank you. | Have you taken | this medicine before? // 감사합니다 | 드신 적 있나요 | 이 약을 전에 // 감사합니다. 이 약 드셔 보신 적 있으세요?
+Sora> No. | How do I take it? // 아니요 | 어떻게 먹나요 // 아니요. 어떻게 먹나요?
+Pharmacist> One capsule, | twice a day, | for ten days. // 한 캡슐 | 하루 두 번 | 열흘 동안 // 한 캡슐씩, 하루 두 번, 열흘 동안이요.
+Sora> With food or without? // 음식과 함께요, 아니면 없이요 // 식사랑 같이요, 아니면 빈속에요?
+Pharmacist> With food is better. | It's easier | on your stomach. // 음식과 함께가 더 좋아요 | 더 편해요 | 위에 // 식사와 함께 드시는 게 좋아요. 속이 더 편하거든요.
+Sora> What if | I forget one? // ~하면 어쩌죠 | 하나를 잊으면 // 한 번 잊어버리면요?
+Pharmacist> Take it when you remember, | unless it's almost time | for the next one. | Never take two at once. // 생각났을 때 드세요 | 거의 시간이 아니라면 | 다음 것의 | 절대 한꺼번에 두 개를 드시지 마세요 // 생각났을 때 드시되, 다음 약 먹을 때가 다 됐으면 건너뛰세요. 한꺼번에 두 개는 절대 안 돼요.
+Sora> Can I stop | when I feel better? // 멈춰도 되나요 | 나아지면 // 나으면 그만 먹어도 되나요?
+Pharmacist> No. | Finish all of them, | even if you feel fine. // 아니요 | 전부 다 드세요 | 괜찮게 느껴지더라도 // 아니요. 괜찮아지더라도 끝까지 다 드세요.
+Sora> Let me check. | One capsule, twice a day, | with food, | for ten days. // 확인해 볼게요 | 한 캡슐, 하루 두 번 | 음식과 함께 | 열흘 동안 // 확인할게요. 한 캡슐씩 하루 두 번, 식사와 함께, 열흘 동안.
+Pharmacist> Exactly. | If you get a rash, | stop and call us | right away. // 맞아요 | 발진이 나면 | 멈추고 전화하세요 | 바로 // 맞아요. 발진이 생기면 바로 멈추고 저희에게 전화 주세요.
+Sora> Thank you. | I'll miss | this voice, though. // 고마워요 | 저는 그리울 거예요 | 이 목소리가, 그래도 // 고맙습니다. 그래도 이 목소리, 그리울 것 같네요.
+V: pick up=찾아가다; prescription=처방(약); date of birth=생년월일; capsule=캡슐; twice=두 번; stomach=위, 속; unless=~이 아니라면; at once=한꺼번에; finish=끝까지 다 하다; even if=~하더라도; rash=발진
+Q: How should Sora take the medicine? | *One capsule twice a day with food for ten days | Two capsules once a day for ten days | One capsule every ten days | 소라가 마지막에 되풀이해 확인한 내용과 같습니다.
+Q: What should she do if she feels better after four days? | *Keep taking it until it is finished | Stop taking it at once | Take two capsules at a time | Finish all of them, even if you feel fine.이라고 했습니다.
+Q: How can you make sure you understood? | *Repeat the instructions back. | Nod and leave quickly. | Read it next week. | Let me check. 하고 들은 내용을 되풀이하는 것이 가장 안전합니다.
+R: prescription / twice a day, with food / ten days / finish all of them / rash, call us
+G: 횟수와 기간 :: **once a day / twice a day / three times a day / every six hours / before bed / for ten days.** 숫자를 강하게 읽고, 들은 뒤에는 반드시 **Let me check. Twice a day, for ten days?**라고 되물으세요.
+G: even if와 unless :: **Finish them even if you feel fine.**(괜찮더라도) / **Take it now unless it's almost time for the next one.**(~이 아니라면) 안내문에 자주 나오는 두 접속사입니다. 실제 약은 여기 대화가 아니라 받은 설명서와 의료진의 안내를 따르세요.
+
+@@ L55 | B1 | Afraid of the Dentist | 치과는 무서워 | 55일째 · 치과 | 불안 말하기, 신호 정하기
+C: Dentist=f
+X: 이번에는 벤입니다. 새벽마다 단 빵을 맛본 대가가 어금니에 왔습니다.
+Dentist> Have a seat, Ben. | Which tooth | is bothering you? // 앉으세요, 벤 | 어느 이가 | 당신을 괴롭히나요 // 앉으세요, 벤 씨. 어느 이가 아프세요?
+Ben> This one | in the back. | It hurts | when I drink something cold. // 이것이요 | 뒤쪽에 있는 | 아파요 | 찬 것을 마실 때 // 뒤쪽에 이거요. 찬 거 마실 때 아파요.
+Dentist> When was | your last checkup? // 언제였나요 | 마지막 검진이 // 마지막 검진이 언제였어요?
+Ben> Um. | What year is it? // 음 | 지금이 몇 년이죠 // 음. 올해가 몇 년이죠?
+Dentist> I see. | Are you nervous? // 그렇군요 | 긴장되세요 // 그렇군요. 긴장되세요?
+Ben> A little. | Okay, a lot. | I hate | the sound of the drill. // 조금요 | 좋아요, 많이요 | 저는 싫어요 | 드릴 소리가 // 조금요. 아니, 많이요. 드릴 소리가 정말 싫어요.
+Dentist> Many people do. | Raise your left hand | if you want me to stop. // 많은 사람이 그래요 | 왼손을 드세요 | 제가 멈추기를 원하면 // 다들 그래요. 멈추고 싶으면 왼손을 드세요.
+Ben> Can I | raise it now? // 해도 되나요 | 지금 드는 것을 // 지금 들어도 되나요?
+Dentist> I haven't started yet! // 아직 시작도 안 했어요 // 아직 시작도 안 했는데요!
+Dentist> You have a small cavity. | You'll need a filling. // 작은 충치가 있네요 | 때워야 할 거예요 // 작은 충치가 있네요. 때워야겠어요.
+Ben> Will I feel anything? // 뭔가 느껴질까요 // 아플까요?
+Dentist> First, | I'll numb the area. | You'll feel | a small pinch, | that's all. // 먼저 | 그 부위를 마취할게요 | 느낄 거예요 | 살짝 따끔함을 | 그게 다예요 // 먼저 마취를 할게요. 살짝 따끔하고 그게 다예요.
+~
+Dentist> All done. | Don't eat anything | until the numbness | goes away. // 다 됐어요 | 아무것도 먹지 마세요 | 마취가 | 풀릴 때까지 // 다 됐습니다. 마취가 풀릴 때까지 아무것도 드시지 마세요.
+Ben> That's it? | I was scared | of that? // 그게 끝이에요 | 제가 무서워했나요 | 저것을 // 끝이에요? 제가 이걸 무서워했다고요?
+Dentist> See you in six months. | And less sugar, | please. // 여섯 달 뒤에 봬요 | 그리고 설탕은 덜요 | 부탁해요 // 여섯 달 뒤에 봬요. 단것 좀 줄이시고요.
+Ben> But I'm a baker! // 하지만 저는 제빵사예요 // 저 제빵사인데요!
+V: bother=괴롭히다; checkup=검진; nervous=긴장한; drill=드릴; raise=들다; cavity=충치; filling=(충치) 때운 것; numb=마취하다, 무감각한; pinch=따끔함; go away=사라지다
+Q: What does Ben need? | *A filling for a small cavity | A new front tooth | Medicine for a cough | You have a small cavity. You'll need a filling.이라고 했습니다.
+Q: Why is "What year is it?" funny? | *It shows his last checkup was very long ago. | He really forgot the date. | The dentist has no calendar. | 너무 오래되어 몇 년 전인지 계산해야 한다는 농담입니다.
+Q: You want to say cold drinks cause pain. Which is right? | *It hurts when I drink something cold. | It hurts something cold drinks me. | I hurt the cold drink. | It hurts when + 상황으로 말합니다.
+R: tooth in the back / something cold / sound of the drill / raise your left hand / small cavity
+G: 불안을 먼저 말하세요 :: **I'm a little nervous.** / **I hate the sound of the drill.** / **Can you tell me before you start?** 말해 두면 의료진이 천천히 설명해 줍니다. 신호도 미리 정합니다. **I'll raise my hand if it hurts.**
+G: 치과 단어 :: **cavity**(충치) / **filling**(때우기) / **cleaning**(스케일링) / **numb**(마취된; b는 소리 나지 않음) / **checkup**(검진). 이가 아픈 것은 **toothache**, 잇몸은 **gums**입니다.
+
+@@ L56 | B1 | A Twisted Ankle | 발목을 삐었어요 | 57일째 · 산책로 | 부상 설명, 도움 제안
+X: 다 나은 소라가 벤과 바닷가 산책로를 걷습니다. 그런데 이번에는 벤의 비명이 들립니다.
+Ben> Ow! | My ankle! // 아야 | 내 발목 // 아야! 내 발목!
+Sora> Ben! | What happened? | Don't move. // 벤 | 무슨 일이야 | 움직이지 마 // 벤! 어떻게 된 거야? 움직이지 마.
+Ben> I stepped on a rock | and twisted it. // 돌을 밟았어 | 그리고 삐었어 // 돌을 밟고 삐었어.
+Sora> Can you | put any weight on it? // 할 수 있어 | 거기에 체중을 싣는 것을 // 디딜 수 있겠어?
+Ben> A little. | It hurts, | but I can stand. // 조금 | 아파 | 하지만 설 수 있어 // 조금은. 아프긴 한데 설 수는 있어.
+Sora> Sit down here. | Let me look. | It's swelling up. // 여기 앉아 | 내가 볼게 | 부어오르고 있어 // 여기 앉아 봐. 어디 보자. 부어오르네.
+Ben> Is it broken? // 부러졌어 // 부러진 거야?
+Sora> I don't know. | I design whales, | not ankles. // 몰라 | 나는 고래를 디자인해 | 발목이 아니라 // 몰라. 난 고래 디자이너지 발목 전문가가 아니야.
+Sora> If you can't walk on it | later, | we're getting an X-ray. // 걸을 수 없으면 | 나중에 | 엑스레이를 찍을 거야 // 이따가도 못 걸으면 엑스레이 찍으러 갈 거야.
+Ben> Okay, Mom. // 알겠어요, 엄마 // 네, 엄마.
+Sora> Put your arm | around my shoulder. | Ready? | One, two, three. // 팔을 둘러 | 내 어깨에 | 준비됐어 | 하나, 둘, 셋 // 팔을 내 어깨에 둘러. 준비됐지? 하나, 둘, 셋.
+~
+Sora> Keep it up | on the pillow. | Here's some ice. // 그것을 올려 둬 | 베개 위에 | 여기 얼음이야 // 발은 베개 위에 올려 둬. 얼음 여기 있어.
+Sora> Wrap it in a towel first. | Not on your skin. // 먼저 수건에 싸 | 피부에 직접 말고 // 먼저 수건에 싸서. 맨살에 대지 말고.
+Ben> How do you | know all this? // 어떻게 너는 | 이것을 다 알아 // 이런 걸 다 어떻게 알아?
+Sora> I used to play volleyball. | Badly. // 나는 예전에 배구를 했어 | 못하게 // 예전에 배구를 했거든. 못하긴 했지만.
+V: ankle=발목; step on=밟다; twist=삐다, 비틀다; put weight on=체중을 싣다; swell up=부어오르다; broken=부러진; X-ray=엑스레이; shoulder=어깨; pillow=베개; wrap=싸다; volleyball=배구
+Q: How did Ben hurt his ankle? | *He stepped on a rock. | He fell off his bike. | He was playing volleyball. | I stepped on a rock and twisted it.라고 했습니다.
+Q: When will they get an X-ray? | *If Ben can't walk on it later | If the ice melts | If Sora gets tired | 나중에도 디디지 못하면 찍으러 가겠다고 했습니다.
+Q: Your friend falls down. What do you say first? | *Are you okay? What happened? | Why are you so slow? | How do you do? | 먼저 상태를 확인하고, 움직이지 말라고 한 뒤 상황을 묻습니다.
+R: rock, twisted ankle / put weight on it / swelling / arm around my shoulder / ice in a towel
+G: 다친 곳 말하기 :: **I twisted my ankle.** / **I cut my finger.** / **I hit my head.** / **I burned my hand.** 주어는 I, 몸 앞에는 my를 붙입니다. 머리를 세게 부딪쳤거나 전혀 디딜 수 없다면 지켜보지 말고 진료를 받으세요.
+G: 도와주는 말 :: **Let me help you.** / **Put your arm around my shoulder.** / **Take it easy.** / **Should I call someone?** 급할 때는 의문문보다 짧은 명령문이 더 잘 전달됩니다.
+
+@@ L57 | B1 | I Lost My Wallet | 지갑을 잃어버렸어요 | 58일째 · 분실 | 언제·어디서 기억 더듬기
+X: 약국 앞에서 가방을 연 소라의 얼굴이 하얘집니다. 지갑이 없습니다.
+Sora> Oh no. | My wallet | is gone. // 이런 | 내 지갑이 | 없어졌어 // 이런. 지갑이 없어졌어.
+Ben> Are you sure? | Check your other pockets. // 확실해 | 다른 주머니를 확인해 봐 // 확실해? 다른 주머니도 봐.
+Sora> I've checked | everywhere. // 확인했어 | 모든 곳을 // 다 봤어.
+Ben> Okay, | let's think. | When did you | last see it? // 좋아 | 생각해 보자 | 언제 너는 | 그것을 마지막으로 봤어 // 자, 생각해 보자. 마지막으로 본 게 언제야?
+Sora> At the café. | I paid for our tea. // 카페에서 | 내가 우리 차 값을 냈어 // 카페에서. 내가 찻값을 냈잖아.
+Ben> And then? // 그리고 그다음은 // 그다음은?
+Sora> We sat on the bench | by the water. | I took out | my phone. // 우리는 벤치에 앉았어 | 물가의 | 나는 꺼냈어 | 내 전화를 // 바닷가 벤치에 앉았지. 거기서 휴대전화를 꺼냈고.
+Ben> Maybe it fell out | then. // 아마 떨어졌나 봐 | 그때 // 그때 빠졌나 보다.
+Sora> My cards are in it. | And my museum ID. | And Grandma's photo. // 내 카드가 그 안에 있어 | 그리고 박물관 신분증도 | 그리고 할머니 사진도 // 카드도 들어 있고, 박물관 출입증도, 할머니 사진도 있는데.
+Ben> First, | call the bank | and block your cards. // 먼저 | 은행에 전화해 | 그리고 카드를 정지해 // 먼저 은행에 전화해서 카드부터 정지해.
+Sora> You're right. | I'm shaking. | Can you call the café? // 맞아 | 나 떨고 있어 | 네가 카페에 전화해 줄래 // 맞아. 나 손이 떨려. 카페에는 네가 전화해 줄래?
+Ben> Already calling. | Luis? | It's Ben. | Did anyone find | a brown wallet? // 벌써 걸고 있어 | 루이스 | 벤이에요 | 누가 찾았나요 | 갈색 지갑을 // 벌써 걸고 있어. 루이스? 벤이에요. 혹시 누가 갈색 지갑 주웠어요?
+Ben> He says no. | But he'll look | under the tables. // 그는 아니래 | 하지만 볼 거야 | 탁자 밑을 // 없대. 그래도 탁자 밑을 찾아봐 준대.
+Sora> Let's go back | the same way. | Slowly. // 돌아가자 | 같은 길로 | 천천히 // 왔던 길로 돌아가 보자. 천천히.
+V: wallet=지갑; be gone=없어지다; pocket=주머니; everywhere=모든 곳; last=마지막으로; bench=벤치; take out=꺼내다; fall out=빠지다; block=(카드를) 정지하다; shake=떨다; the same way=같은 길로
+Q: Where does Ben think the wallet fell out? | *At the bench by the water | Inside the pharmacy | In Sora's bedroom | 벤치에서 휴대전화를 꺼낼 때 빠졌을 거라고 짐작합니다.
+Q: What should Sora do first? | *Block her cards | Buy a new wallet | Take a photo of the bench | 먼저 은행에 전화해 카드를 정지하라고 했습니다.
+Q: Your friend can't find her keys. What do you ask? | *When did you last see them? | When will they see you? | How last are your keys? | 기억을 더듬게 돕는 가장 좋은 질문입니다.
+R: wallet is gone / paid at the café / bench by the water / block your cards / the same way
+G: is gone과 lost :: **My wallet is gone.**은 "있어야 할 곳에 없다", **I lost my wallet.**은 "잃어버렸다", **Someone stole my wallet.**은 "훔쳐 갔다"입니다. 확실하지 않으면 is gone을 쓰세요.
+G: 마지막으로 본 때 묻기 :: **When did you last see it?** / **Where did you last use it?** last를 동사 앞에 놓습니다. 답은 **I last saw it at the café.**입니다.
+
+@@ L58 | B1 | Lost and Found | 분실물 센터 | 59일째 · 경찰서 | 물건 자세히 묘사하기
+C: Officer=m; Woman=f
+X: 다음 날 아침, 소라는 경찰서의 분실물 창구에 갔습니다. 그곳에서 낯익은 목소리를 듣습니다.
+Officer> Good morning. | What did you lose? // 안녕하세요 | 무엇을 잃어버리셨나요 // 안녕하세요. 뭘 잃어버리셨어요?
+Sora> A wallet. | I lost it yesterday | near the harbor. // 지갑이요 | 어제 잃어버렸어요 | 항구 근처에서 // 지갑이요. 어제 항구 근처에서요.
+Officer> Can you | describe it for me? // 해 주시겠어요 | 그것을 묘사하는 것을 // 어떻게 생겼는지 말씀해 주시겠어요?
+Sora> It's brown leather, | about this big, | with a small button. // 갈색 가죽이에요 | 이 정도 크기고 | 작은 단추가 있어요 // 갈색 가죽이고, 크기는 이만하고, 작은 단추가 달려 있어요.
+Officer> What was inside? // 안에 무엇이 있었나요 // 안에는 뭐가 있었나요?
+Sora> Two bank cards, | my museum ID, | and an old photo | of my grandmother. // 은행 카드 두 장 | 박물관 신분증 | 그리고 오래된 사진이요 | 제 할머니의 // 은행 카드 두 장, 박물관 출입증, 그리고 할머니의 오래된 사진이요.
+Officer> Nothing like that yet. | Please fill out | this report. // 아직 그런 것은 없네요 | 작성해 주세요 | 이 신고서를 // 아직 그런 건 안 들어왔네요. 신고서를 작성해 주세요.
+Woman> Excuse me. | I found this wallet | on a bench. // 실례합니다 | 저는 이 지갑을 찾았어요 | 벤치에서 // 실례합니다. 벤치에서 이 지갑을 주웠는데요.
+Sora> That's mine! | That's my grandmother! // 그것은 제 거예요 | 저분이 제 할머니예요 // 제 거예요! 저분이 저희 할머니예요!
+Woman> Wait, | I know you. | "Turn left | at the bakery"! // 잠깐만요 | 저는 당신을 알아요 | "왼쪽으로 도세요 | 빵집에서" // 잠깐, 저 알아요! "빵집에서 왼쪽으로 도세요"!
+Sora> It's you! | You helped me | on my fourth day here. // 당신이군요 | 당신이 저를 도와줬어요 | 제가 온 지 나흘째에 // 그분이시네요! 여기 온 지 나흘째 되던 날 길을 알려 주셨죠.
+Woman> Did you | find the museum? // 당신은 | 박물관을 찾았나요 // 박물관은 잘 찾으셨어요?
+Sora> I did. | I don't know | how to thank you. // 찾았어요 | 저는 모르겠어요 | 어떻게 감사해야 할지 // 네. 어떻게 감사해야 할지 모르겠어요.
+Woman> Just show me | your whale. | My daughter | won't stop talking about it. // 그냥 보여 주세요 | 당신의 고래를 | 제 딸이 | 그 얘기를 멈추질 않아요 // 그 고래나 보여 주세요. 딸이 그 얘기만 하거든요.
+Sora> Anytime. | You two are | my guests. // 언제든지요 | 두 분은 ~예요 | 제 손님 // 언제든지요. 두 분은 제 손님이세요.
+V: lose=잃어버리다; harbor=항구; describe=묘사하다; leather=가죽; button=단추; report=신고서; mine=내 것; how to thank you=어떻게 감사해야 할지; guest=손님
+Q: Who found the wallet? | *The woman who once gave Sora directions | A police officer at the harbor | Luis from the café | 넷째 날 빵집에서 왼쪽으로 돌라고 알려 준 사람입니다.
+Q: What does the woman want? | *To see the whale with her daughter | Some money from the wallet | A new bakery | Just show me your whale.이라고 했습니다.
+Q: How do you describe a lost bag clearly? | *It's black, about this big, with a red zipper. | It's a bag. You know, a bag. | It's very my favorite. | 색·재질 → 크기 → 눈에 띄는 특징 순으로 말합니다.
+R: near the harbor / brown leather, button / two cards, a photo / turn left at the bakery / see the whale
+G: 묘사의 순서 :: 색과 재질 **It's brown leather.** → 크기 **about this big / the size of my hand** → 특징 **with a small button** → 내용물 **There were two cards in it.** 신고할 때 이 순서대로 적으세요.
+G: I don't know how to thank you :: 고마움이 아주 클 때 씁니다. 비슷한 말로 **I can't thank you enough.** / **You saved my day.** / **I really owe you one.**(신세를 졌어요.)이 있습니다.
+
+@@ L59 | B1 | Not Really Okay | 사실은 안 괜찮아 | 60일째 · 부엌의 대화 | 힘든 마음 말하고 듣기
+X: 밤늦은 부엌. 그레이스가 차를 따르며 소라에게 한 번 더 묻습니다.
+Grace> You're quiet tonight. | Are you okay? // 오늘 밤 조용하네요 | 괜찮아요 // 오늘은 조용하네요. 괜찮아요?
+Sora> I'm fine. // 괜찮아요 // 괜찮아요.
+Grace> Fine, | or really fine? // 괜찮은 거예요 | 아니면 정말 괜찮은 거예요 // 그냥 괜찮은 거예요, 진짜 괜찮은 거예요?
+Sora> Not really fine, | I guess. // 정말 괜찮지는 않아요 | 그런 것 같아요 // 진짜 괜찮은 건 아닌 것 같아요.
+Grace> Do you want | to talk about it? // 원해요 | 그것에 대해 이야기하는 것을 // 얘기하고 싶어요?
+Sora> I got sick, | I lost my wallet, | and I missed | my sister's birthday call. // 저는 아팠고 | 지갑을 잃어버렸고 | 그리고 놓쳤어요 | 동생의 생일 통화를 // 아팠고, 지갑도 잃어버렸고, 동생 생일 통화도 놓쳤어요.
+Sora> They're all small things. | But they feel big | at night. // 다 작은 일들이에요 | 하지만 크게 느껴져요 | 밤에는 // 다 별거 아닌 일인데 밤이 되면 크게 느껴져요.
+Grace> That makes sense. | You've had | a hard two weeks. // 그럴 만해요 | 당신은 보냈어요 | 힘든 2주를 // 그럴 만해요. 힘든 2주였잖아요.
+Sora> And everything takes | twice the energy | in English. // 그리고 모든 것이 들어요 | 두 배의 힘이 | 영어로는 // 그리고 영어로 하면 뭐든 두 배로 힘이 들어요.
+Grace> I never thought | about that. | It must be exhausting. // 나는 한 번도 생각 못 했어요 | 그것에 대해 | 정말 지치겠어요 // 그런 생각은 못 했네요. 정말 지치겠어요.
+Sora> Sometimes I just want | to be funny | without thinking. // 가끔은 그냥 원해요 | 웃기기를 | 생각하지 않고 // 가끔은 생각 안 하고 그냥 웃기고 싶어요.
+Grace> You are funny, dear. | "I design whales, | not ankles." | Ben told everyone. // 당신은 재미있어요 | "나는 고래를 디자인해 | 발목이 아니라" | 벤이 모두에게 말했어요 // 소라 씨 재미있어요. "난 고래 디자이너지 발목 전문가가 아니야." 벤이 온 동네에 말하고 다녔어요.
+Sora> He did? // 그가요 // 벤이요?
+Grace> Call your sister tomorrow. | Tonight, | drink your tea | and go to bed. // 내일 동생에게 전화해요 | 오늘 밤은 | 차를 마셔요 | 그리고 자러 가요 // 동생한테는 내일 전화하고, 오늘 밤은 차 마시고 자요.
+Sora> Thank you | for asking twice. // 감사해요 | 두 번 물어봐 주셔서 // 두 번 물어봐 주셔서 고마워요.
+V: quiet=조용한; I guess=~인 것 같아요; miss=놓치다; make sense=이해가 되다; hard=힘든; energy=힘, 에너지; exhausting=몹시 지치게 하는; without thinking=생각하지 않고; twice=두 번
+Q: Why is Sora sad? | *Several small problems came together. | She lost her job. | Ben laughed at her English. | 아픈 일, 지갑, 동생 생일 통화를 놓친 일이 겹쳤습니다.
+Q: How does Grace help? | *She listens and asks again. | She tells Sora to go home. | She solves every problem at once. | 해결책보다 먼저 "Fine, or really fine?"라고 다시 물어 주었습니다.
+Q: A friend tells you about a hard time. What do you say? | *That must be hard. I'm here for you. | That's nothing. Forget it. | Why are you telling me? | 판단하지 않고 힘들겠다고 알아주는 말이 먼저입니다.
+R: fine or really fine / sick, wallet, birthday call / big at night / twice the energy / thank you for asking twice
+G: 마음을 알아주는 말 :: **That makes sense.**(그럴 만해) / **That must be hard.**(힘들겠다) / **I'm sorry you're going through this.** / **Do you want to talk about it?** 충고는 상대가 원할 때만 하세요. **Do you want advice, or just an ear?**
+G: 괜찮지 않다고 말하기 :: **Not really.** / **To be honest, I'm having a hard time.** / **I've been better.**(좋지는 않아요) 늘 I'm fine이라고만 답할 필요는 없습니다. 힘든 마음이 오래 이어지면 가까운 사람이나 전문가에게 이야기하세요.
+
+@@ L60 | B1 | Two Months In | 두 달이 지났다 | 61일째 · 영상 메시지 | 현재완료로 경험 정리하기
+X: 유리에게 늦은 생일 영상 메시지를 보내는 날. 소라는 두 달 동안 해 본 일을 세어 봅니다.
+Sora> Happy late birthday, Yuri! | Did you get | the box? // 늦었지만 생일 축하해, 유리 | 받았어 | 상자를 // 유리야, 늦었지만 생일 축하해! 상자는 받았어?
+Sora> I'm sorry | I missed your call. | I was sick, | and I slept | for fourteen hours. // 미안해 | 네 전화를 놓쳐서 | 나는 아팠어 | 그리고 잤어 | 열네 시간 동안 // 전화 못 받아서 미안해. 아파서 열네 시간을 잤거든.
+Sora> I'm much better now. // 지금은 훨씬 나아졌어 // 지금은 훨씬 나아졌어.
+~
+Sora> I've been here | for two months. | Can you believe it? // 나는 여기 있었어 | 두 달 동안 | 믿어져 // 여기 온 지 두 달이야. 믿어져?
+Sora> I've made kimchi | with a baker. // 나는 김치를 만들었어 | 제빵사와 함께 // 제빵사랑 김치도 담가 봤고.
+Sora> I've bought a lamp | from a real ship. // 나는 램프를 샀어 | 진짜 배에서 나온 // 진짜 배에서 나온 램프도 샀어.
+Sora> I've lost a suitcase, | a wallet, | and my voice. // 나는 가방을 잃어버렸어 | 지갑을 | 그리고 내 목소리를 // 가방도, 지갑도, 목소리도 잃어버려 봤지.
+Sora> But guess what? | They all came back. // 하지만 있잖아 | 그것들은 다 돌아왔어 // 그런데 있잖아, 전부 돌아왔어.
+~
+Sora> I haven't been brave | every day. // 나는 용감하지는 않았어 | 매일 // 날마다 용감했던 건 아니야.
+Sora> Some days | I ate cereal for dinner | and spoke to nobody. // 어떤 날은 | 저녁으로 시리얼을 먹었어 | 그리고 아무와도 말하지 않았어 // 어떤 날은 저녁으로 시리얼을 먹고 아무하고도 말을 안 했어.
+Sora> But I've learned | one important thing. // 하지만 나는 배웠어 | 한 가지 중요한 것을 // 그래도 중요한 걸 하나 배웠어.
+Sora> When I ask for help, | people usually smile. // 내가 도움을 청하면 | 사람들은 대개 웃어 줘 // 도와달라고 하면 사람들은 대개 웃어 줘.
+Sora> I've got thirty days left, | and I want | to use every one. // 30일쯤 남았어 | 그리고 나는 원해 | 하루하루를 다 쓰기를 // 이제 한 달쯤 남았어. 하루도 빠짐없이 잘 쓰고 싶어.
+Sora> Now, | open the box slowly. | The socks are clean, | I promise. // 자 | 상자를 천천히 열어 봐 | 양말은 깨끗해 | 약속해 // 자, 이제 상자를 천천히 열어 봐. 양말은 깨끗해, 약속할게.
+V: miss a call=전화를 못 받다; much better=훨씬 나은; can you believe it=믿어져?; come back=돌아오다; brave=용감한; cereal=시리얼; ask for help=도움을 청하다; have … left=~이 남다; promise=약속하다
+Q: What three things did Sora lose and get back? | *Her suitcase, her wallet, and her voice | Her lamp, her phone, and her socks | Her job, her keys, and her map | 가방(L02), 지갑(L57), 목소리(L51)가 모두 돌아왔습니다.
+Q: What has Sora learned? | *People are usually kind when you ask for help. | It is better to do everything alone. | Cereal is a good dinner. | When I ask for help, people usually smile.이라고 했습니다.
+Q: Which sentence talks about life experience? | *I've made kimchi with a baker. | I made kimchi yesterday. | I am making kimchi now. | 언제인지보다 "해 본 적이 있다"가 중요하면 현재완료를 씁니다.
+R: late birthday / two months / kimchi, lamp / suitcase, wallet, voice / ask for help
+G: 경험은 I've + 과거분사 :: **I've made kimchi.** / **I've lost my wallet.** / **I've never been brave.** 구체적인 때(**yesterday, last week**)를 붙이면 과거형으로 바꿉니다. **I lost my wallet last week.**
+G: 두 달 결산 말하기 :: ① 기간 **I've been here for two months.** ② 해 본 일 세 가지 **I've …, I've …, and I've …** ③ 배운 것 **I've learned that …** ④ 남은 시간 **I've got thirty days left.** 이 틀로 자기 이야기를 여섯 문장 말해 보세요.

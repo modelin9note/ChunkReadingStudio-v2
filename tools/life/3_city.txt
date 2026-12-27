@@ -1,0 +1,254 @@
+## life3 | 거리와 가게 | Around Town | A2 | 버스, 길 찾기, 옷 가게, 환불, 택배, 우체국, 은행, 벼룩시장까지 도시에서 혼자 해내는 영어입니다.
+
+@@ L21 | A2 | Does This Bus Go Downtown? | 이 버스 시내로 가나요 | 21일째 · 버스 | Does this … go to …?
+C: Driver=f
+X: 비 오는 아침, 소라는 걷는 대신 처음으로 버스를 탑니다.
+Sora> Good morning. | Does this bus | go to the Sea Museum? // 안녕하세요 | 이 버스가 | 바다 박물관에 가나요 // 안녕하세요. 이 버스 바다 박물관 가나요?
+Driver> No, | but it stops | near the library. | You can walk | from there. // 아니요 | 하지만 그것은 서요 | 도서관 근처에 | 걸을 수 있어요 | 거기서부터 // 아니요, 그런데 도서관 근처에 서요. 거기서 걸어가시면 돼요.
+Sora> Okay. | How much | is the fare? // 네 | 얼마예요 | 요금이 // 네. 요금이 얼마예요?
+Driver> Two fifty. | Exact change only, | or tap your card. // 2달러 50센트요 | 정확한 잔돈만요 | 아니면 카드를 대세요 // 2달러 50센트요. 거스름돈은 없으니 딱 맞게 내시거나 카드를 대세요.
+Sora> I'll tap. | Could you tell me | when to get off? // 카드로 할게요 | 말해 주시겠어요 | 언제 내려야 하는지 // 카드로 할게요. 언제 내려야 하는지 알려 주시겠어요?
+Driver> Sure. | It's the sixth stop. | Sit near the front. // 그럼요 | 여섯 번째 정류장이에요 | 앞쪽 가까이 앉으세요 // 그럼요. 여섯 번째 정류장이에요. 앞쪽에 앉으세요.
+~
+Sora> Excuse me, sir. | Is anyone | sitting here? // 실례합니다 | 누군가 | 여기 앉아 있나요 // 실례합니다. 여기 자리 있나요?
+Tom> Sora! | It's me, Tom. | Sit down, | sit down. // 소라 씨 | 나예요, 톰 | 앉아요 | 앉아요 // 소라 씨! 나예요, 톰. 어서 앉아요.
+Sora> Oh, Tom! | I didn't see | your face | behind the newspaper. // 아, 톰 | 못 봤어요 | 얼굴을 | 신문 뒤의 // 아, 톰! 신문에 가려서 얼굴을 못 봤어요.
+Tom> I take this bus | every day. | It's always late | on rainy days. // 나는 이 버스를 타요 | 매일 | 그것은 항상 늦어요 | 비 오는 날에는 // 난 매일 이 버스를 타요. 비 오는 날엔 늘 늦죠.
+Sora> Which stop | is the library? // 어느 정류장이 | 도서관인가요 // 도서관이 어느 정류장이에요?
+Tom> The next one. | Get ready. | He never stops | for long. // 다음 것이요 | 준비해요 | 그는 절대 서지 않아요 | 오래 // 다음이요. 내릴 준비해요. 절대 오래 안 서거든요.
+Driver> I heard that, Tom! | And I'm a she! // 들었어요, 톰 | 그리고 저는 여자예요 // 다 들려요, 톰! 그리고 저 여자거든요!
+V: stop=서다, 정류장; near=~ 근처에; fare=요금; exact change=딱 맞는 돈; tap=(카드를) 대다; get off=내리다; front=앞쪽; behind=~ 뒤에
+Q: Where will Sora get off? | *Near the library | In front of the museum | At the last stop | 버스는 박물관까지 가지 않고 도서관 근처에 섭니다.
+Q: What mistake does Tom make? | *He calls the driver "he." | He gets off too early. | He forgets his newspaper. | 운전사는 여자입니다. And I'm a she!라고 받아쳤습니다.
+Q: You want to sit next to a stranger. What do you say? | *Is anyone sitting here? | Who are you sitting? | Are you a seat? | Is this seat taken?도 같은 뜻입니다. 앉아도 되면 상대는 No, go ahead.라고 답합니다.
+R: near the library / two fifty / sixth stop / Tom's newspaper / I'm a she
+G: Does this bus go to …? :: **Does this bus go to the airport?** / **Does this train stop at Central?** 노선을 모르면 타기 전에 기사에게 묻는 것이 가장 빠릅니다. 답이 No여도 대안(**but it stops near …**)을 들으세요.
+G: when to + 동사 :: "언제 ~해야 하는지"를 짧게 만듭니다. **Tell me when to get off.** / **I don't know where to go.** / **Show me how to use it.** 의문사 + to + 동사로 외우세요.
+
+@@ L22 | A2 | We Got on the Wrong Train | 전철을 잘못 탔다 | 22일째 · 전철 | the wrong + 명사, have to
+C: Announcement=f
+X: 벤과 소라는 이웃 도시의 빵 축제에 갑니다. 그런데 창밖 풍경이 뭔가 이상합니다.
+Sora> Ben, | why is the sea | on the left? // 벤 | 왜 바다가 | 왼쪽에 있어 // 벤, 왜 바다가 왼쪽에 있어?
+Ben> The sea? | Uh-oh. // 바다 | 이런 // 바다? 이런.
+Sora> What do you mean, | "uh-oh"? // 무슨 뜻이야 | "이런"이라니 // "이런"이라니, 무슨 말이야?
+Ben> I think | we got on | the wrong train. // 내 생각에 | 우리가 탔어 | 잘못된 기차를 // 우리 기차를 잘못 탄 것 같아.
+Announcement> The next station | is Pine Hill. | Doors open | on the right. // 다음 역은 | 파인 힐입니다 | 문은 열립니다 | 오른쪽으로 // 다음 역은 파인 힐입니다. 내리실 문은 오른쪽입니다.
+Sora> Pine Hill? | That's north. | We want | to go south. // 파인 힐이라고 | 그건 북쪽이야 | 우리는 원해 | 남쪽으로 가기를 // 파인 힐? 거긴 북쪽이잖아. 우린 남쪽으로 가야 하는데.
+Ben> We have to get off | and change trains. // 우리는 내려야 해 | 그리고 기차를 갈아타야 해 // 내려서 갈아타야 해.
+Sora> Which platform? // 어느 승강장이야 // 어느 승강장으로?
+Ben> The one | across the tracks. | Follow me! // 그것 | 선로 건너편의 | 나를 따라와 // 선로 건너편. 따라와!
+~
+Sora> The sign says | the next train is | in three minutes. // 표지판에는 적혀 있어 | 다음 기차가 | 3분 뒤라고 // 표지판을 보니 다음 기차가 3분 뒤야.
+Ben> See? | We'll only be | a little late. // 봐 | 우리는 ~일 거야 | 조금만 늦을 // 봤지? 조금밖에 안 늦어.
+Sora> Ben, | the festival ends | at noon. // 벤 | 축제는 끝나 | 정오에 // 벤, 축제 정오에 끝나.
+Ben> Then we'll taste | the bread | very, very quickly. // 그럼 우리는 맛볼 거야 | 빵을 | 아주아주 빨리 // 그럼 빵을 아주아주 빨리 맛보면 되지.
+V: wrong=잘못된; get on=타다; station=역; north=북쪽; south=남쪽; change trains=기차를 갈아타다; platform=승강장; track=선로; follow=따라가다
+Q: How does Sora notice the problem? | *The sea is on the wrong side. | She hears Ben laughing. | The train stops suddenly. | 바다가 왼쪽에 보이는 것이 이상하다고 말했습니다.
+Q: What do they have to do? | *Get off and take a train the other way | Stay on until the last station | Go home and bake bread | 내려서 반대편 승강장에서 갈아타야 합니다.
+Q: You call the wrong person. What do you say? | *Sorry, I have the wrong number. | Sorry, I am the bad number. | Sorry, the number is false you. | the wrong + 명사는 "엉뚱한 ~"입니다. wrong 앞에는 the를 씁니다.
+R: sea on the left / wrong train / Pine Hill, north / change trains / festival ends at noon
+G: the wrong + 명사 :: **the wrong train** / **the wrong size** / **the wrong address**. "틀린"이 아니라 "원하던 것이 아닌"이라는 뜻입니다. 반대는 **the right train**입니다.
+G: get on, get off, change :: 버스·기차·비행기는 **get on / get off**, 택시·승용차는 **get in / get out of**입니다. 갈아타기는 **change trains** 또는 **transfer**라고 합니다. trains처럼 복수로 쓰는 점에 주의하세요.
+
+@@ L23 | A2 | I'm Lost | 길을 잃었어요 | 23일째 · 전화 | There is / 현재진행형으로 위치 설명
+X: 저녁 산책을 나온 소라가 골목에서 길을 잃었습니다. 휴대전화 배터리는 4퍼센트입니다.
+Sora> Grace? | It's Sora. | I'm lost. // 그레이스 | 소라예요 | 길을 잃었어요 // 그레이스? 소라예요. 길을 잃었어요.
+Grace> Don't panic, dear. | What can you see? // 당황하지 마요 | 무엇이 보여요 // 당황하지 마요. 뭐가 보여요?
+Sora> There's a church | with a green roof. // 교회가 있어요 | 초록 지붕이 있는 // 초록 지붕 교회가 있어요.
+Grace> Is there | a gas station | next to it? // 있어요 | 주유소가 | 그 옆에 // 그 옆에 주유소가 있어요?
+Sora> No. | There's a small shop, | but it's closed. // 아니요 | 작은 가게가 있어요 | 하지만 닫혔어요 // 아니요. 작은 가게가 있는데 문을 닫았어요.
+Grace> What's the name | on the sign? // 이름이 뭐예요 | 간판에 있는 // 간판에 뭐라고 쓰여 있어요?
+Sora> "Fishman's Bikes." | Please hurry. | My phone is dying. // "피시먼 자전거" | 서둘러 주세요 | 제 전화가 죽어 가요 // "피시먼 자전거"요. 빨리요, 배터리가 다 돼 가요.
+Grace> Oh, I know | where you are! | You're standing | on Mill Road. // 아, 알아요 | 당신이 어디 있는지 | 서 있네요 | 밀 로드에 // 아, 어딘지 알겠어요! 밀 로드에 서 있네요.
+Grace> Walk toward | the church. | Then go | down the hill. // 쪽으로 걸어요 | 교회 | 그다음 가요 | 언덕 아래로 // 교회 쪽으로 걸어요. 그다음 언덕을 내려가고요.
+Sora> Toward the church, | down the hill. | Then what? // 교회 쪽으로 | 언덕 아래로 | 그다음에는요 // 교회 쪽, 언덕 아래로. 그다음은요?
+Grace> Then listen. // 그다음 귀를 기울여요 // 그다음엔 귀를 기울여 봐요.
+Sora> Listen? | Grace? | Oh no, | it's dead. // 귀를 기울이라고요 | 그레이스 | 이런 | 꺼졌네 // 귀를요? 그레이스? 이런, 꺼졌네.
+~
+Sora> Wait. | Is that | a guitar? // 잠깐 | 저것은 ~인가 | 기타 // 잠깐. 저거 기타 소리 아니야?
+Sora> Thank you, Ben. | I can hear | my way home. // 고마워, 벤 | 나는 들을 수 있어 | 집으로 가는 길을 // 고마워, 벤. 집 가는 길이 들린다.
+V: lost=길을 잃은; panic=당황하다; roof=지붕; gas station=주유소; closed=문을 닫은; sign=간판, 표지판; dying=(배터리가) 다 되어 가는; toward=~ 쪽으로; hill=언덕
+Q: What does Grace ask first? | *What Sora can see | Why Sora went out | When Sora will come home | What can you see?로 위치를 알아내려 합니다.
+Q: How does Sora finally find the house? | *She hears Ben's guitar. | She asks a bike seller. | She charges her phone. | 전화는 꺼졌지만 기타 소리를 따라갈 수 있었습니다.
+Q: Your battery is almost empty. What do you say? | *My phone is dying. | My phone is killing. | My phone was born. | 배터리가 거의 없으면 dying, 꺼졌으면 dead입니다.
+R: green roof church / closed shop / Mill Road / down the hill / guitar
+G: 내 위치 설명하기 :: **There's a church with a green roof.** / **I'm standing in front of a bank.** / **I'm on Mill Road.** 큰 건물, 간판의 이름, 거리 이름 순으로 말하면 상대가 찾기 쉽습니다.
+G: I know where you are :: 문장 속에 들어간 의문문은 순서가 평서문처럼 바뀝니다. **Where are you?** → **I know where you are.** / **Where is the station?** → **Do you know where the station is?**
+
+@@ L24 | A2 | Small Talk in the Car | 차 안의 잡담 | 24일째 · 호출 택시 | 가벼운 대화 이어 가기
+C: Driver=m
+X: 박물관 행사가 늦게 끝나 앱으로 차를 불렀습니다. 기사 오마르는 조용한 사람일까요, 말이 많은 사람일까요?
+Driver> Hi, are you Sora? // 안녕하세요, 소라 씨인가요 // 안녕하세요, 소라 씨 맞으세요?
+Sora> Yes. | And you're Omar? // 네 | 오마르 씨이고요 // 네. 오마르 씨죠?
+Driver> That's me. | Busy night? // 저예요 | 바쁜 밤이었나요 // 네, 맞아요. 바쁜 하루셨어요?
+Sora> Very. | We had an event | at the museum. // 아주요 | 저희는 행사가 있었어요 | 박물관에서 // 아주요. 박물관에서 행사가 있었거든요.
+Driver> Oh, nice. | How did it go? // 오, 좋네요 | 어떻게 됐어요 // 오, 그래요? 잘됐어요?
+Sora> Pretty well. | Only one child | cried. // 꽤 잘요 | 아이 한 명만 | 울었어요 // 꽤 잘됐어요. 우는 아이가 한 명뿐이었거든요.
+Driver> That's a success! | I have three kids. | Someone is | always crying. // 그건 성공이네요 | 저는 아이가 셋이에요 | 누군가는 | 항상 울고 있죠 // 그럼 대성공이네요! 전 애가 셋인데 누군가는 늘 울고 있어요.
+Sora> How old are they? // 그들은 몇 살이에요 // 몇 살이에요?
+Driver> Two, five, and nine. | How about you? | Are you from here? // 두 살, 다섯 살, 아홉 살이요 | 당신은요 | 여기 출신이세요 // 두 살, 다섯 살, 아홉 살이요. 손님은요? 여기 분이세요?
+Sora> No, I'm from Korea. | I'm here | for three months. // 아니요, 한국에서 왔어요 | 저는 여기 있어요 | 석 달 동안 // 아니요, 한국에서 왔어요. 석 달 동안 있어요.
+Driver> How do you like | it so far? // 어떠세요 | 지금까지 // 지내 보니 어떠세요?
+Sora> I love it. | But I miss | the food. // 아주 좋아요 | 하지만 그리워요 | 음식이 // 정말 좋아요. 그런데 음식이 그리워요.
+Driver> You can drop me | a good review, | and I'll tell you | about a Korean place. // 남겨 주세요 | 좋은 평을 | 그러면 말해 드릴게요 | 한국 식당에 대해 // 별점 잘 주시면 한국 식당 하나 알려 드릴게요.
+Sora> Five stars. | Now talk! // 별 다섯 개요 | 이제 말하세요 // 별 다섯 개요. 어서 말씀해 주세요!
+V: busy=바쁜; event=행사; how did it go=어떻게 됐어요?; pretty=꽤; success=성공; so far=지금까지; miss=그리워하다; review=평가, 후기
+Q: How was the museum event? | *It went pretty well. | It was canceled. | All the children cried. | Pretty well. Only one child cried.라고 농담처럼 말했습니다.
+Q: What does Sora miss? | *Korean food | Her old job | Her car | But I miss the food.라고 했습니다.
+Q: Your friend had an interview today. What do you ask? | *How did it go? | How did it come? | How was it going to? | 끝난 일의 결과를 물을 때 How did it go?를 씁니다.
+R: Omar / museum event / three kids / so far / five stars
+G: 대화를 이어 주는 질문 :: **How did it go?** / **How do you like it so far?** / **How about you?** 답한 뒤 되묻는 **How about you?** 하나만 있어도 대화가 끊기지 않습니다.
+G: 짧은 반응 :: **Oh, nice.** / **Really?** / **That's a success!** / **No way!** 반응은 짧고 억양은 크게 합니다. 무표정한 yes보다 훨씬 자연스럽습니다.
+
+@@ L25 | A2 | Can I Try This On? | 입어 봐도 될까요 | 25일째 · 옷 가게 | try on, too + 형용사
+C: Clerk=f
+X: 아침 공기가 차가워졌습니다. 그레이스의 스웨터를 돌려줄 때가 되었습니다.
+Clerk> Hi there. | Are you looking | for anything special? // 안녕하세요 | 찾고 계세요 | 특별한 무언가를 // 안녕하세요. 특별히 찾으시는 거 있으세요?
+Sora> I need | a warm jacket. // 저는 필요해요 | 따뜻한 재킷이 // 따뜻한 재킷이 필요해요.
+Clerk> What size are you? // 사이즈가 어떻게 되세요 // 사이즈가 어떻게 되세요?
+Sora> I'm not sure | in American sizes. | Maybe a small? // 잘 모르겠어요 | 미국 사이즈로는 | 아마 스몰이요 // 미국 사이즈로는 잘 모르겠어요. 스몰쯤일까요?
+Clerk> Try this one. | It's very popular. // 이것을 입어 보세요 | 아주 인기 있어요 // 이거 한번 입어 보세요. 아주 인기 있는 거예요.
+Sora> Can I try it on? | Where is | the fitting room? // 입어 봐도 되나요 | 어디에 있나요 | 탈의실이 // 입어 봐도 되나요? 탈의실이 어디예요?
+Clerk> Right behind you. // 바로 뒤에요 // 바로 뒤에 있어요.
+~
+Clerk> How does it fit? // 어떻게 맞나요 // 잘 맞으세요?
+Sora> The body is fine, | but the arms | are too long. // 몸통은 괜찮아요 | 하지만 팔이 | 너무 길어요 // 몸통은 맞는데 팔이 너무 길어요.
+Clerk> Let me get you | an extra small. // 가져다드릴게요 | 엑스트라 스몰을 // 엑스트라 스몰을 가져다드릴게요.
+Sora> And do you have it | in another color? | Yellow is | a bit bright. // 그리고 그것이 있나요 | 다른 색으로 | 노란색은 | 조금 밝아요 // 다른 색도 있나요? 노란색은 좀 튀어서요.
+Clerk> We have gray, navy, | and dark green. // 회색, 남색이 있어요 | 그리고 진한 초록이요 // 회색, 남색, 진초록이 있어요.
+Sora> Green, please. | It matches | my suitcase. // 초록이요 | 그것은 어울려요 | 제 여행 가방과 // 초록색이요. 제 여행 가방이랑 어울리거든요.
+Clerk> Good choice. | It's thirty percent off | today, too. // 좋은 선택이에요 | 30퍼센트 할인이에요 | 오늘은 게다가 // 잘 고르셨어요. 게다가 오늘 30퍼센트 할인이에요.
+V: look for=찾다; jacket=재킷; try on=입어 보다; fitting room=탈의실; fit=(크기가) 맞다; bright=밝은; match=어울리다; off=할인된
+Q: What is wrong with the first jacket? | *The arms are too long. | The body is too tight. | The color is too dark. | the arms are too long이라고 했습니다.
+Q: Why does Sora choose green? | *It matches her suitcase. | It is the only color left. | Grace likes green. | 초록 여행 가방과 어울린다는 농담입니다.
+Q: Shoes hurt your feet. What do you say? | *They're too tight. | They're too tried. | They're too light. | 꽉 끼면 tight, 헐거우면 loose입니다.
+R: warm jacket / fitting room / arms too long / dark green / thirty percent off
+G: try on의 자리 :: 대명사는 가운데에 넣습니다. **Can I try it on?** (O) / **Can I try on it?** (X) 명사는 양쪽 다 됩니다. **try on the jacket** / **try the jacket on**.
+G: 옷 가게의 대답 세 가지 :: 구경만 할 때는 **I'm just looking, thanks.** / 마음에 들 때는 **I'll take it.** / 생각해 볼 때는 **I'll think about it.** 부담 없이 쓸 수 있는 말들입니다.
+
+@@ L26 | A2 | I'd Like to Return This | 환불하고 싶어요 | 26일째 · 환불 | I'd like to return/exchange
+C: Clerk=m
+X: 어제 산 전기 주전자가 물을 끓이지 못합니다. 소라는 영수증을 챙겨 가게로 갑니다.
+Sora> Hi. | I'd like to | return this kettle. // 안녕하세요 | 하고 싶어요 | 이 주전자를 반품하기를 // 안녕하세요. 이 주전자를 반품하고 싶어요.
+Clerk> Is there | anything wrong with it? // 있나요 | 무언가 문제가 // 무슨 문제가 있나요?
+Sora> Yes. | It turns on, | but the water | doesn't get hot. // 네 | 켜지기는 해요 | 하지만 물이 | 뜨거워지지 않아요 // 네. 켜지기는 하는데 물이 안 뜨거워져요.
+Clerk> I'm sorry about that. | Do you have | the receipt? // 죄송합니다 | 가지고 계세요 | 영수증을 // 죄송합니다. 영수증 있으세요?
+Sora> Here it is. | I bought it | yesterday. // 여기 있어요 | 저는 그것을 샀어요 | 어제 // 여기요. 어제 샀어요.
+Clerk> Would you like | a refund | or an exchange? // 원하세요 | 환불을 | 아니면 교환을 // 환불해 드릴까요, 교환해 드릴까요?
+Sora> What's an exchange? // 교환이 뭐예요 // 익스체인지가 뭐예요?
+Clerk> You give me this one, | and I give you | a new one. // 이것을 제게 주세요 | 그러면 제가 드려요 | 새것을 // 이걸 주시면 새 걸로 드리는 거예요.
+Sora> I see. | An exchange, please. | I need my tea. // 그렇군요 | 교환이요 | 저는 차가 필요해요 // 그렇군요. 교환해 주세요. 차 없이는 못 살거든요.
+Clerk> Let's test it | before you go. // 그것을 시험해 봐요 | 가시기 전에 // 가시기 전에 한번 시험해 보죠.
+Sora> Good idea. // 좋은 생각이에요 // 좋은 생각이네요.
+Clerk> Hmm. | This one doesn't work, | either. // 음 | 이것도 작동하지 않네요 | 역시 // 음, 이것도 안 되네요.
+Sora> Is it | plugged in? // 그것이 ~인가요 | 플러그가 꽂힌 // 플러그는 꽂혀 있나요?
+Clerk> Oh. | Well… | now it works! // 아 | 음 | 이제 되네요 // 아. 음… 이제 되네요!
+V: return=반품하다; kettle=주전자; turn on=켜지다, 켜다; receipt=영수증; refund=환불; exchange=교환; test=시험하다; either=~도 (아니다); plugged in=플러그가 꽂힌
+Q: What was wrong with the first kettle? | *It turned on, but it did not heat the water. | It did not turn on at all. | It had a hole in it. | It turns on, but the water doesn't get hot.이라고 설명했습니다.
+Q: What did the clerk forget? | *To plug in the new kettle | To check the receipt | To give the money back | 새 주전자의 플러그가 꽂혀 있지 않았습니다.
+Q: You want your money back. What do you ask for? | *A refund | A review | A recipe | refund는 환불, exchange는 교환입니다.
+R: kettle / doesn't get hot / receipt / exchange / plugged in
+G: 고장 설명하기 :: 되는 것과 안 되는 것을 나눠 말합니다. **It turns on, but it doesn't get hot.** / **It works, but it makes a strange noise.** / **It won't turn on.** 짧아도 정확합니다.
+G: too와 either :: 긍정에는 too, 부정에는 either를 붙입니다. **This one works, too.** / **This one doesn't work, either.** 짧게는 **Me, too.** / **Me, neither.**라고 합니다.
+
+@@ L27 | A2 | Where's My Package? | 택배가 안 와요 | 27일째 · 고객 상담 | It says …, 상황 설명
+C: Agent=f
+X: 앱에는 '배송 완료'라고 뜨는데 문 앞에는 아무것도 없습니다. 비스킷만 꼬리를 흔들고 있습니다.
+Agent> Thank you | for calling QuickBox. | How may I help you? // 감사합니다 | 퀵박스에 전화 주셔서 | 어떻게 도와드릴까요 // 퀵박스에 전화 주셔서 감사합니다. 무엇을 도와드릴까요?
+Sora> Hi. | My package | hasn't arrived. // 안녕하세요 | 제 소포가 | 도착하지 않았어요 // 안녕하세요. 택배가 안 왔어요.
+Agent> Could I have | the tracking number? // 받을 수 있을까요 | 운송장 번호를 // 운송장 번호를 알려 주시겠어요?
+Sora> It's Q, | seven seven, | four one two. // Q이고요 | 77 | 412예요 // Q77412예요.
+Agent> It says | it was delivered | this morning. // 나와 있어요 | 그것이 배달되었다고 | 오늘 아침에 // 오늘 아침에 배송된 걸로 나오네요.
+Sora> I know, | but it isn't | at my door. // 알아요 | 하지만 그것은 없어요 | 제 문 앞에 // 네, 그런데 문 앞에 없어요.
+Agent> Did you check | with your neighbors? // 확인해 보셨나요 | 이웃들에게 // 이웃분들께 확인해 보셨어요?
+Sora> Yes. | Nobody has it. // 네 | 아무도 가지고 있지 않아요 // 네. 아무한테도 없대요.
+Agent> The driver took a photo. | I see a blue door | and… a dog? // 기사가 사진을 찍었어요 | 파란 문이 보이네요 | 그리고… 개가요 // 기사가 찍은 사진이 있네요. 파란 문이랑… 개가 보이는데요?
+Sora> A dog? | One moment, please. // 개요 | 잠시만요 // 개요? 잠시만요.
+~
+Sora> Biscuit! | What's under | your blanket? // 비스킷 | 무엇이 밑에 있니 | 네 담요 // 비스킷! 담요 밑에 그게 뭐야?
+Sora> I'm so sorry. | I found it. | My dog | was sleeping on it. // 정말 죄송해요 | 찾았어요 | 저희 개가 | 그 위에서 자고 있었어요 // 정말 죄송해요. 찾았어요. 저희 개가 깔고 자고 있었네요.
+Agent> That's the best answer | I've heard | all week. // 그것은 최고의 대답이에요 | 제가 들은 | 이번 주 내내 // 이번 주에 들은 답 중에 최고네요.
+V: package=소포, 택배; arrive=도착하다; tracking number=운송장 번호; deliver=배달하다; check with=~에게 확인하다; nobody=아무도 ~않다; blanket=담요; one moment=잠시만요
+Q: What does the tracking system say? | *The package was delivered. | The package is still in the truck. | The package was sent back. | It says it was delivered this morning.이라고 했습니다.
+Q: Where was the package? | *Under the dog's blanket | At a neighbor's house | Behind the blue door of a shop | 비스킷이 담요 밑에 두고 그 위에서 자고 있었습니다.
+Q: You need the other person to wait on the phone. What do you say? | *One moment, please. | One movement, please. | One month, please. | Hold on, please.나 Just a second.도 씁니다.
+R: hasn't arrived / tracking number / delivered this morning / a photo with a dog / blanket
+G: It says … :: 글이나 화면의 내용을 전할 때 씁니다. **It says it was delivered.** / **The sign says the shop is closed.** / **My phone says it's five degrees.** say를 쓰지만 사람이 아니어도 됩니다.
+G: hasn't arrived :: 아직 일어나지 않은 일은 현재완료로 말합니다. **It hasn't arrived.** / **She hasn't called.** / **I haven't eaten yet.** 문장 끝의 yet은 "아직"을 강조합니다.
+
+@@ L28 | A2 | Sending a Box Home | 집으로 상자 보내기 | 28일째 · 우체국 | by + 날짜, 선택하기
+C: Clerk=m
+X: 유리의 생일이 3주 남짓 남았습니다. 소라는 소금 사탕과 조개껍데기를 상자에 담았습니다.
+Clerk> Next, please. // 다음 분이요 // 다음 분 오세요.
+Sora> Hello. | I'd like to | send this to Korea. // 안녕하세요 | 하고 싶어요 | 이것을 한국에 보내기를 // 안녕하세요. 이걸 한국으로 보내고 싶어요.
+Clerk> What's inside? // 안에 무엇이 있나요 // 안에 뭐가 들었나요?
+Sora> Candy, seashells, | and a birthday card. // 사탕, 조개껍데기요 | 그리고 생일 카드요 // 사탕이랑 조개껍데기, 생일 카드요.
+Clerk> Anything fragile? // 깨지기 쉬운 것이 있나요 // 깨지기 쉬운 거 있나요?
+Sora> The shells are. | I wrapped them | in my socks. // 조개껍데기가요 | 저는 그것들을 쌌어요 | 제 양말로 // 조개껍데기요. 제 양말로 쌌어요.
+Clerk> Clean socks, | I hope. // 깨끗한 양말이길 | 바라요 // 깨끗한 양말이겠죠.
+Clerk> Please fill out | this form. // 작성해 주세요 | 이 양식을 // 이 양식을 작성해 주세요.
+Sora> How long | will it take? // 얼마나 | 걸릴까요 // 얼마나 걸리나요?
+Clerk> Regular mail | takes four weeks. | Express takes | five days. // 일반 우편은 | 4주 걸려요 | 빠른우편은 걸려요 | 5일 // 일반은 4주, 특급은 5일 걸려요.
+Sora> It has to arrive | by November fourth. // 그것은 도착해야 해요 | 11월 4일까지 // 11월 4일까지는 도착해야 해요.
+Clerk> Then you need express. | It's sixty-one dollars. // 그럼 특급이 필요하네요 | 61달러예요 // 그럼 특급으로 하셔야겠네요. 61달러입니다.
+Sora> Sixty-one? | The candy was | four dollars! // 61이요 | 사탕은 ~였는데요 | 4달러 // 61달러요? 사탕은 4달러였는데요!
+Clerk> Well, | your sister | must be special. // 글쎄요 | 동생분이 | 특별한가 봐요 // 동생분이 아주 특별하신가 봐요.
+Sora> She is. | Express, please. // 그래요 | 특급으로요 // 맞아요. 특급으로 보내 주세요.
+V: inside=안에; seashell=조개껍데기; fragile=깨지기 쉬운; wrap=싸다; fill out=작성하다; form=양식; regular mail=일반 우편; express=특급, 빠른우편; special=특별한
+Q: How did Sora protect the shells? | *She wrapped them in socks. | She put them in a glass jar. | She covered them with candy. | I wrapped them in my socks.라고 했습니다.
+Q: Why does Sora choose express mail? | *The box must arrive by November fourth. | Regular mail does not go to Korea. | Express is cheaper. | 일반 우편은 4주가 걸려 생일에 맞출 수 없습니다.
+Q: The report is due no later than Friday. Which is right? | *I have to finish it by Friday. | I have to finish it until Friday. | I have to finish it from Friday. | 마감은 by, 계속되는 기간의 끝은 until입니다.
+R: candy and seashells / fragile, socks / four weeks or five days / by November fourth / sixty-one dollars
+G: by와 until :: 둘 다 "~까지"지만 다릅니다. **by**는 마감, **until**은 계속입니다. **It has to arrive by Friday.** / **I'm staying here until Friday.** 한국어로는 같아서 가장 자주 틀리는 짝입니다.
+G: must be로 짐작하기 :: **Your sister must be special.** / **You must be hungry.** / **This must be the place.** 증거가 있어 거의 확신할 때 씁니다. must를 길게 끌지 말고 뒤의 형용사를 강조하세요.
+
+@@ L29 | A2 | The Machine Ate My Card | 기계가 카드를 먹었어요 | 29일째 · 은행 | 과거형으로 순서대로 설명하기
+C: Teller=f
+X: 현금인출기가 카드를 삼킨 채 조용해졌습니다. 소라는 은행 창구로 달려갑니다.
+Sora> Excuse me. | I need some help. | The machine | ate my card. // 실례합니다 | 도움이 필요해요 | 기계가 | 제 카드를 먹었어요 // 실례합니다. 좀 도와주세요. 기계가 제 카드를 먹었어요.
+Teller> Oh dear. | Which machine? // 저런 | 어느 기계요 // 저런. 어느 기계요?
+Sora> The one outside, | on the left. // 밖에 있는 것이요 | 왼쪽에 // 밖에 왼쪽 거요.
+Teller> What happened exactly? // 정확히 무슨 일이 있었나요 // 정확히 어떻게 된 건가요?
+Sora> I put in my card | and typed my PIN. // 저는 카드를 넣었어요 | 그리고 비밀번호를 눌렀어요 // 카드를 넣고 비밀번호를 눌렀어요.
+Sora> Then the screen | went black. | No card, | no money. // 그다음 화면이 | 까맣게 됐어요 | 카드도 없고 | 돈도 없어요 // 그러더니 화면이 까매졌어요. 카드도 안 나오고 돈도 안 나왔어요.
+Teller> Don't worry. | Your card is safe | inside the machine. // 걱정 마세요 | 카드는 안전해요 | 기계 안에 // 걱정 마세요. 카드는 기계 안에 안전하게 있어요.
+Sora> Can you get it out | today? // 그것을 꺼낼 수 있나요 | 오늘 // 오늘 꺼낼 수 있나요?
+Teller> Someone will open it | in twenty minutes. | Do you have ID? // 누군가 그것을 열 거예요 | 20분 뒤에 | 신분증 있으세요 // 20분 뒤에 직원이 열 거예요. 신분증 있으세요?
+Sora> Yes. | Was any money | taken out? // 네 | 돈이 조금이라도 | 빠져나갔나요 // 네. 혹시 돈이 빠져나갔나요?
+Teller> Let me look. | No, | your balance | hasn't changed. // 볼게요 | 아니요 | 잔액은 | 바뀌지 않았어요 // 확인해 볼게요. 아니요, 잔액은 그대로예요.
+Sora> What a relief. // 정말 다행이네요 // 정말 다행이에요.
+Teller> Please take a seat. | There's coffee | by the window. // 앉아 계세요 | 커피가 있어요 | 창가에 // 앉아 계세요. 창가에 커피가 있어요.
+Sora> Thank you. | At least | the coffee machine | is working. // 고맙습니다 | 적어도 | 커피 기계는 | 작동하네요 // 고맙습니다. 그래도 커피 기계는 되네요.
+V: machine=기계; exactly=정확히; PIN=비밀번호(숫자); screen=화면; safe=안전한; get out=꺼내다; take out=인출하다; balance=잔액; what a relief=정말 다행이다; at least=적어도
+Q: What happened after Sora typed her PIN? | *The screen went black. | The card came back broken. | The machine gave too much money. | Then the screen went black.이라고 설명했습니다.
+Q: Is Sora's money safe? | *Yes, her balance has not changed. | No, someone took it. | Nobody can check today. | your balance hasn't changed라고 직원이 확인했습니다.
+Q: You explain a problem step by step. Which is best? | *I put in my card. Then the screen went black. | Card black machine screen problem. | The screen puts my card then. | 과거형 + Then으로 일어난 순서대로 말하면 됩니다.
+R: machine ate my card / PIN / black screen / twenty minutes / balance
+G: What happened? 에 답하기 :: 원인을 몰라도 순서대로 말하면 됩니다. **I put in my card. Then the screen went black. After that, nothing happened.** 한 문장에 한 동작씩, 과거형으로 말하세요.
+G: What a + 명사! :: 감정을 한마디로 나타냅니다. **What a relief!** / **What a day!** / **What a pity!** What을 높게 시작해 끝을 내립니다. 혼잣말로도 자연스럽습니다.
+
+@@ L30 | A2 | The Flea Market Lamp | 벼룩시장의 램프 | 30일째 · 벼룩시장 | 흥정하기, 비교급
+C: Seller=m
+X: 한 달째 되는 일요일. 소라는 방에 둘 램프를 찾다가 배 모양의 낡은 램프를 발견합니다.
+Sora> Ben, look | at this lamp. | It's shaped | like a ship. // 벤, 봐 | 이 램프를 | 모양이야 | 배처럼 생긴 // 벤, 이 램프 좀 봐. 배 모양이야.
+Ben> It's older | than Grace. // 그것은 더 오래됐어 | 그레이스보다 // 그레이스보다 나이가 많겠는데.
+Sora> I love it. | Excuse me, | how much is this? // 정말 마음에 들어 | 저기요 | 이것은 얼마예요 // 정말 마음에 들어. 저기요, 이거 얼마예요?
+Seller> Thirty-five. | It's from | a real ship. // 35달러요 | 그것은 나온 거예요 | 진짜 배에서 // 35달러요. 진짜 배에서 나온 거예요.
+Sora> Does it work? // 작동하나요 // 불은 들어오나요?
+Seller> Most of the time. // 대부분은요 // 대개는요.
+Sora> Hmm. | It has a scratch here. | Could you do | twenty? // 음 | 여기 긁힌 자국이 있네요 | 해 주실 수 있나요 | 20에 // 음, 여기 긁힌 자국이 있네요. 20달러에 안 될까요?
+Seller> Twenty? | That's too low. | How about thirty? // 20이요 | 그건 너무 낮아요 | 30은 어때요 // 20이요? 너무 싸요. 30 어때요?
+Ben> We saw | a cheaper one | over there. // 저희는 봤어요 | 더 싼 것을 | 저쪽에서 // 저쪽에서 더 싼 걸 봤는데요.
+Seller> But not | a nicer one. // 하지만 아니죠 | 더 멋진 것은 // 그래도 이것보다 멋지진 않죠.
+Sora> Twenty-five, | and I'll take it | right now. // 25요 | 그러면 살게요 | 지금 바로 // 25달러면 지금 바로 살게요.
+Seller> You're good at this. | All right, | twenty-five. // 이거 잘하시네요 | 좋아요 | 25요 // 흥정 잘하시네요. 좋아요, 25달러요.
+~
+Ben> Where did you | learn that? // 어디서 너는 | 그것을 배웠어 // 그런 건 어디서 배웠어?
+Sora> From my grandmother. | She never paid | the first price. // 할머니한테서 | 할머니는 절대 내지 않았어 | 첫 번째 가격을 // 할머니한테서. 할머니는 처음 부른 값을 낸 적이 없거든.
+V: be shaped like=~ 모양이다; real=진짜의; most of the time=대개; scratch=긁힌 자국; low=낮은; how about=~은 어때요?; cheaper=더 싼; right now=지금 바로; price=가격
+Q: How much does Sora pay for the lamp? | *Twenty-five dollars | Thirty-five dollars | Twenty dollars | 35에서 시작해 20, 30을 거쳐 25달러에 샀습니다.
+Q: Which reason does Sora give for a lower price? | *The lamp has a scratch. | The lamp is too heavy. | The lamp is from a ship. | It has a scratch here.라고 흠을 짚고 값을 깎았습니다.
+Q: What did Sora learn from her grandmother? | *Never pay the first price. | Never buy old things. | Always go with a friend. | She never paid the first price.라고 했습니다.
+R: ship lamp / thirty-five / a scratch / twenty-five, right now / the first price
+G: 흥정의 세 문장 :: **Could you do twenty?** / **What's your best price?** / **I'll take it for twenty-five.** 가격 제안은 웃으며, 이유(**It has a scratch.**)를 하나 붙이면 부드럽습니다. 일반 매장에서는 흥정하지 않습니다.
+G: 비교급 :: 짧은 말은 -er, 긴 말은 more를 씁니다. **cheaper, older, nicer** / **more expensive, more beautiful**. 비교 대상은 than으로 붙입니다. **It's older than Grace.**
